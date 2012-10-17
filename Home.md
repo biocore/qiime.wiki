@@ -1,1 +1,1 @@
-Welcome to the qiime wiki!
+Find the QIIME website at [www.qiime.org](www.qiime.org).
