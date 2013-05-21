@@ -1,1 +1,1 @@
-Find the QIIME website at [www.qiime.org](www.qiime.org).
+Find the QIIME website at [www.qiime.org](http://www.qiime.org).
