@@ -67,6 +67,8 @@ step):
 
 sed -i '$ d' ~/.bashrc
 echo -e '\nSOFTWARE_HOME=/qiime_software\n. $SOFTWARE_HOME/activate.sh' | sudo tee -a /etc/profile
+sudo apt-get install libhdf5-serial-dev
+sudo pip install h5py
 
 Message of the day
 ------------------
