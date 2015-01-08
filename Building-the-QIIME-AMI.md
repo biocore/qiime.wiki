@@ -47,6 +47,10 @@ step):
    sudo pip install qiime
    ```
 
+sudo mkdir /qiime_software
+ubuntu@ip-10-138-37-54:~$ sudo chown ubuntu /qiime_software
+ubuntu@ip-10-138-37-54:~$ sudo chgrp ubuntu /qiime_software
+
 Message of the day
 ------------------
 
