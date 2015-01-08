@@ -42,6 +42,7 @@ step):
 
    ```
    sudo easy_install -U distribute pip
+   sudo apt-get remove python-matplotlib*
    sudo pip install distribute numpy numexpr matplotlib --upgrade
    sudo pip install qiime
    ```
