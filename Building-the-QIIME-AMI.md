@@ -41,7 +41,7 @@ step):
 1. Perform a base QIIME install:
 
    ```
-   sudo pip install numpy --upgrade
+   sudo pip install distribute numpy --upgrade
    sudo pip install qiime
    ```
 
