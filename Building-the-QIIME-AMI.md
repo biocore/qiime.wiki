@@ -45,6 +45,40 @@ step):
    sudo pip install qiime
    ```
 
+Message of the day
+------------------
+
+The following text should be included as the message of the day (so it is printed when user's boot a new QIIME virtual machine instance):
+
+```
+   ___      _____  _____  ____    ____  ________
+ .'   `.   |_   _||_   _||_   \  /   _||_   __  |
+/  .-.  \    | |    | |    |   \/   |    | |_ \_|
+| |   | |    | |    | |    | |\  /| |    |  _| _
+\  `-'  \_  _| |_  _| |_  _| |_\/_| |_  _| |__/ |
+ `.___.\__||_____||_____||_____||_____||________|
+
+
+QIIME 1.9.0 AMI (derived from the StarCluster Ubuntu 12.04 AMI)
+www.qiime.org
+
+Getting help: help.qiime.org
+QIIME script index: scripts.qiime.org
+QIIME workshops: workshops.qiime.org
+StarCluster (building AWS-based clusters): star.mit.edu/cluster
+IPython, and the IPython Notebook: ipython.org
+Software Carpentry (educational resources for Linux and scientific computing):
+    software-carpentry.org
+
+QIIME is powered by scikit-bio: scikit-bio.org
+Qiita, QIIME-powered microbiome data storage and analysis: qiita.microbio.me
+
+To print configuration and version info for QIIME and its dependencies, run:
+    print_qiime_config.py
+
+Current System Stats:
+```
+
 Acknowledgements
 ----------------
 This document was initially derived from our [AMI release notes](https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit?usp=sharing) and the [qiime-deploy README.md](https://github.com/qiime/qiime-deploy/blob/master/README.md).
