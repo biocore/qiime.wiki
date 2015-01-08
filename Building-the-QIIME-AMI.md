@@ -65,10 +65,19 @@ step):
     python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-dev/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
     ```
 
-sed -i '$ d' ~/.bashrc
-echo -e '\nSOFTWARE_HOME=/qiime_software\n. $SOFTWARE_HOME/activate.sh' | sudo tee -a /etc/profile
-sudo apt-get install libhdf5-serial-dev
-sudo pip install h5py
+1. Adding sourcing of the QIIME activation script to ``/etc/profile``:
+
+    ```
+    sed -i '$ d' ~/.bashrc
+    echo -e '\nSOFTWARE_HOME=/qiime_software\n. $SOFTWARE_HOME/activate.sh' | sudo tee -a /etc/profile
+    ```
+
+1. Install HDF5:
+
+    ```
+    sudo apt-get install libhdf5-serial-dev
+    sudo pip install h5py
+    ```
 
 Message of the day
 ------------------
