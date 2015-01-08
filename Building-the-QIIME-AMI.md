@@ -72,6 +72,7 @@ Software Carpentry (educational resources for Linux and scientific computing):
 
 QIIME is powered by scikit-bio: scikit-bio.org
 Qiita, QIIME-powered microbiome data storage and analysis: qiita.microbio.me
+biocore, collaboratively developed bioinformatics software: github.com/biocore
 
 To print configuration and version info for QIIME and its dependencies, run:
     print_qiime_config.py
