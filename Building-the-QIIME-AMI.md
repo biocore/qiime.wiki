@@ -19,16 +19,16 @@ step):
     sudo apt-get -y update
     ```
 
-1. Remove OpenBLAS from the image. OpenBLAS would produce annoying warnings when any QIIME command was run (see [QIIME's #1704](https://github.com/biocore/qiime/issues/1704) for more detail):
+1. Remove OpenBLAS from the image. OpenBLAS would produce annoying warnings when any QIIME command was run (see [QIIME's #1704](https://github.com/biocore/qiime/issues/1704) for more detail). Also remove matplotlib, which comes pre-installed via aptitude (failure to remove matplotlib results in a broken installation when installing/upgrading via pip below):
 
     ```
-    sudo apt-get -y remove libopenblas-base
+    sudo apt-get -y remove libopenblas-base python-matplotlib*
     ```
 
 1. Install QIIME's requisite libraries:
 
     ```
-    sudo apt-get --force-yes -y install python-dev libncurses5-dev libssl-dev libzmq-dev libgsl0-dev openjdk-6-jdk libxml2 libxslt1.1 libxslt1-dev ant git subversion build-essential zlib1g-dev libpng12-dev libfreetype6-dev mpich2 libreadline-dev gfortran unzip libmysqlclient18 libmysqlclient-dev ghc sqlite3 libsqlite3-dev libc6-i386 libbz2-dev tcl-dev tk-dev r-base r-base-dev libatlas-dev libatlas-base-dev liblapack-dev swig
+    sudo apt-get --force-yes -y install python-dev libncurses5-dev libssl-dev libzmq-dev libgsl0-dev openjdk-6-jdk libxml2 libxslt1.1 libxslt1-dev ant git subversion build-essential zlib1g-dev libpng12-dev libfreetype6-dev mpich2 libreadline-dev gfortran unzip libmysqlclient18 libmysqlclient-dev ghc sqlite3 libsqlite3-dev libc6-i386 libbz2-dev tcl-dev tk-dev r-base r-base-dev libatlas-dev libatlas-base-dev liblapack-dev swig libhdf5-serial-dev
     ```
 
 1. Install QIIME's requisite R packages:
@@ -42,8 +42,7 @@ step):
 
    ```
    sudo easy_install -U distribute pip
-   sudo apt-get remove python-matplotlib*
-   sudo pip install numpy numexpr --upgrade
+   sudo pip install numpy numexpr h5py ipython[all] --upgrade
    sudo pip install qiime
    ```
 
@@ -72,101 +71,110 @@ step):
     echo -e '\nSOFTWARE_HOME=/qiime_software\n. $SOFTWARE_HOME/activate.sh' | sudo tee -a /etc/profile
     ```
 
-1. Install HDF5:
+1. Make [biom-format](http://biom-format.org/) commands tab-completable (via [pyqi](http://pyqi.readthedocs.org/en/latest/)):
 
     ```
-    sudo apt-get install libhdf5-serial-dev
-    sudo pip install h5py
+    mkdir /qiime_software/.bash_completion.d
+    pyqi make-bash-completion --command-config-module biom.interfaces.optparse.config --driver-name biom -o /qiime_software/.bash_completion.d/biom
+    echo -e '\nfor f in /qiime_software/.bash_completion.d/*;\ndo\n    source $f;\ndone' | sudo tee -a /etc/profile
     ```
 
-mkdir /qiime_software/.bash_completion.d
-pyqi make-bash-completion --command-config-module biom.interfaces.optparse.config --driver-name biom -o /qiime_software/.bash_completion.d/biom
-echo -e '\nfor f in /qiime_software/.bash_completion.d/*;\ndo\n    source $f;\ndone' | sudo tee -a /etc/profile
+1. Modify QIIME config file's temp directory:
 
-sudo pip install --upgrade ipython[all]
+    ```
+    mkdir ~/temp
+    sed -i -e's/temp_dir\t\/tmp\//temp_dir\t$HOME\/temp\//' /qiime_software/qiime_config
+    ```
 
-mkdir ~/temp
-edit /qiime_software/qiime_config
-change temp_dir line to: temp_dir        $HOME/temp/
+1. Set up IPython Notebook server to be accessible from a web browser (modified from instructions in [#1367](https://github.com/biocore/qiime/issues/1367)):
 
-ipython profile create
-edit ~/.ipython/profile_default/ipython_notebook_config.py, replace:
+    ```
+    ipython profile create
+    sed -i "s/# c.NotebookApp.ip = 'localhost'/c.NotebookApp.ip = '*'/" ~/.ipython/profile_default/ipython_notebook_config.py
+    sed -i "s/# c.NotebookApp.open_browser = True/c.NotebookApp.open_browser = False/" ~/.ipython/profile_default/ipython_notebook_config.py
+    sed -i "s/# c.NotebookApp.password = u''/c.NotebookApp.password = u'sha1:8f4908e22921:69d3122a66fba11bf1922b116fbb290c1ffec501'/" ~/.ipython/profile_default/ipython_notebook_config.py
+    ```
 
-# c.NotebookApp.ip = 'localhost'
+1. The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance). To do this, first remove the StarCluster message of the day (we instead credit StarCluster in ours):
 
-with:
+    ```
+    sudo rm /etc/update-motd.d/00-starcluster
+    ```
 
-c.NotebookApp.ip = '*'
+    Then create a new file, ``/etc/update-motd.d/00-qiime``, with the following contents:
 
-replace:
-
-# c.NotebookApp.open_browser = True
-
-with:
-
-c.NotebookApp.open_browser = False
-
-replace:
-
-# c.NotebookApp.password = u''
-
-with:
-
-c.NotebookApp.password = u'sha1:8f4908e22921:69d3122a66fba11bf1922b116fbb290c1ffec501'
-
-rm -f ~/.bash_history ~/.viminfo
-logout with ctrl-d, log back in
-rm ~/.bash_history 
+    ```
+    #!/bin/sh
+    cat<<"EOF"
+       ___      _____  _____  ____    ____  ________
+     .'   `.   |_   _||_   _||_   \  /   _||_   __  |
+    /  .-.  \    | |    | |    |   \/   |    | |_ \_|
+    | |   | |    | |    | |    | |\  /| |    |  _| _
+    \  `-'  \_  _| |_  _| |_  _| |_\/_| |_  _| |__/ |
+     `.___.\__||_____||_____||_____||_____||________|
 
 
-Message of the day
-------------------
+    QIIME 1.9.0 AMI (derived from the StarCluster Ubuntu 12.04 AMI)
+    www.qiime.org
 
-The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance). To do this, first remove the StarCluster message of the day (we instead credit StarCluster in ours):
+    Getting help: help.qiime.org
+    QIIME script index: scripts.qiime.org
+    QIIME workshops: workshops.qiime.org
+    StarCluster (building AWS-based clusters): star.mit.edu/cluster
+    IPython, and the IPython Notebook: ipython.org
+    Software Carpentry (educational resources for Linux and scientific computing):
+        software-carpentry.org
 
-```
-sudo rm /etc/update-motd.d/00-starcluster
-```
+    QIIME is powered by scikit-bio: scikit-bio.org
+    Qiita, QIIME-powered microbiome data storage and analysis: qiita.microbio.me
+    biocore, collaboratively developed bioinformatics software: github.com/biocore
 
-Then create a new file, ``/etc/update-motd.d/00-qiime``
+    To print configuration and version info for QIIME and its dependencies, run:
+        print_qiime_config.py
 
-with the following contents:
+    Current System Stats:
 
-```
-#!/bin/sh
-cat<<"EOF"
-   ___      _____  _____  ____    ____  ________
- .'   `.   |_   _||_   _||_   \  /   _||_   __  |
-/  .-.  \    | |    | |    |   \/   |    | |_ \_|
-| |   | |    | |    | |    | |\  /| |    |  _| _
-\  `-'  \_  _| |_  _| |_  _| |_\/_| |_  _| |__/ |
- `.___.\__||_____||_____||_____||_____||________|
+    EOF
 
+    landscape-sysinfo | grep -iv 'graph this data'
+    ```
 
-QIIME 1.9.0 AMI (derived from the StarCluster Ubuntu 12.04 AMI)
-www.qiime.org
+1. Before finalizing the instance and creating the AMI, run `print_qiime_config.py` to ensure that everything is installed correctly:
 
-Getting help: help.qiime.org
-QIIME script index: scripts.qiime.org
-QIIME workshops: workshops.qiime.org
-StarCluster (building AWS-based clusters): star.mit.edu/cluster
-IPython, and the IPython Notebook: ipython.org
-Software Carpentry (educational resources for Linux and scientific computing):
-    software-carpentry.org
+    ```
+    print_qiime_config.py -tf
+    ```
 
-QIIME is powered by scikit-bio: scikit-bio.org
-Qiita, QIIME-powered microbiome data storage and analysis: qiita.microbio.me
-biocore, collaboratively developed bioinformatics software: github.com/biocore
+    This command should only have a single failure for usearch. Be sure that no warnings are printed in the output (we saw warnings at the top of the output when testing the release candidate).
 
-To print configuration and version info for QIIME and its dependencies, run:
-    print_qiime_config.py
+    Next, run scikit-bio's test suite (this caught some installation errors while testing the release candidate):
 
-Current System Stats:
+    ```
+    nosetests skbio --with-doctest -s -I DONOTIGNOREANYTHING
+    ```
 
-EOF
+    Finally, run QIIME's full test suite:
 
-landscape-sysinfo | grep -iv 'graph this data'
-```
+    ```
+    cd ~/temp
+    wget https://pypi.python.org/packages/source/q/qiime/qiime-1.9.0.tar.gz
+    tar xvf qiime-1.9.0.tar.gz
+    python qiime-1.9.0/tests/all_tests.py
+    ```
+
+    All tests except for those related to usearch, sfffile, and sffinfo **must** pass.
+
+1. Remove history (this must be the final step before creating the AMI with StarCluster):
+
+    ```
+    rm -rf ~/.bash_history ~/.viminfo ~/temp/*
+    ```
+
+1. Logout and create the AMI with [`starcluster ebsimage`](http://star.mit.edu/cluster/docs/0.93.3/manual/create_new_ami.html#creating-an-ebs-backed-ami). Using StarCluster is important because it cleans up private information that will be stored on the instance, such as your public key. **WARNING: This will prevent you (and anyone else) from ever logging into this instance again!**
+
+    ```
+    starcluster ebsimage <instance ID> <image name>
+    ```
 
 Acknowledgements
 ----------------
