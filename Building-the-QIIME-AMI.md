@@ -51,6 +51,23 @@ sudo mkdir /qiime_software
 ubuntu@ip-10-138-37-54:~$ sudo chown ubuntu /qiime_software
 ubuntu@ip-10-138-37-54:~$ sudo chgrp ubuntu /qiime_software
 
+cd /qiime_software/
+ubuntu@ip-10-138-37-54:/qiime_software$ git clone git://github.com/qiime/qiime-deploy.git
+Cloning into 'qiime-deploy'...
+remote: Counting objects: 330, done.
+remote: Total 330 (delta 0), reused 0 (delta 0)
+Receiving objects: 100% (330/330), 91.09 KiB, done.
+Resolving deltas: 100% (168/168), done.
+ubuntu@ip-10-138-37-54:/qiime_software$ git clone git://github.com/qiime/qiime-deploy-conf.git
+Cloning into 'qiime-deploy-conf'...
+remote: Counting objects: 873, done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 873 (delta 0), reused 1 (delta 0)
+Receiving objects: 100% (873/873), 140.18 KiB, done.
+Resolving deltas: 100% (371/371), done.
+ubuntu@ip-10-138-37-54:/qiime_software$ cd qiime-deploy
+ubuntu@ip-10-138-37-54:/qiime_software/qiime-deploy$ python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-dev/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
+
 Message of the day
 ------------------
 
