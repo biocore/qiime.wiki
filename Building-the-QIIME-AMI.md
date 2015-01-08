@@ -114,13 +114,18 @@ with:
 
 c.NotebookApp.password = u'sha1:8f4908e22921:69d3122a66fba11bf1922b116fbb290c1ffec501'
 
+rm -f ~/.bash_history ~/.viminfo
+logout with ctrl-d, log back in
+rm ~/.bash_history 
+
+
 Message of the day
 ------------------
 
 The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance). To do this, first remove the StarCluster message of the day (we instead credit StarCluster in ours):
 
 ```
-rm /etc/update-motd.d/00-starcluster
+sudo rm /etc/update-motd.d/00-starcluster
 ```
 
 Then create a new file, ``/etc/update-motd.d/00-qiime``
