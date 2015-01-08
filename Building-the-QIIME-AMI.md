@@ -83,6 +83,8 @@ mkdir /qiime_software/.bash_completion.d
 pyqi make-bash-completion --command-config-module biom.interfaces.optparse.config --driver-name biom -o /qiime_software/.bash_completion.d/biom
 echo -e '\nfor f in /qiime_software/.bash_completion.d/*;\ndo\n    source $f;\ndone' | sudo tee -a /etc/profile
 
+sudo pip install --upgrade ipython[all]
+
 Message of the day
 ------------------
 
