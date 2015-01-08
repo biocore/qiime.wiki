@@ -47,7 +47,7 @@ step):
    sudo pip install qiime
    ```
 
-1. Prepare and run [``qiime-deploy``](https://github.com/qiime/qiime-deploy):
+1. Prepare to run [``qiime-deploy``](https://github.com/qiime/qiime-deploy):
 
     ```
     sudo mkdir /qiime_software
@@ -57,6 +57,10 @@ step):
     git clone git://github.com/qiime/qiime-deploy.git
     git clone git://github.com/qiime/qiime-deploy-conf.git
     cd qiime-deploy
+
+1. Run [``qiime-deploy``](https://github.com/qiime/qiime-deploy). If this fails, try re-running it as sometimes package downloads may timeout, etc. Note that as of this writing, qiime-deploy pulls the full Greengenes database, which is 3.4GB uncompressed. This is no longer needed by QIIME (since the development of [qiime-default-reference](github.com/biocore/qiime-default-reference)), so if ``gg_otus`` is the only package that fails, you can move on.
+
+    ```
     python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-dev/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
     ```
 
