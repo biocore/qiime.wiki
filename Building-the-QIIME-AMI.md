@@ -49,9 +49,19 @@ step):
 Message of the day
 ------------------
 
-The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance):
+The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance). To do this, first remove the StarCluster message of the day (we instead credit StarCluster in ours):
 
 ```
+rm /etc/update-motd.d/00-starcluster
+```
+
+Then create a new file, ``/etc/update-motd.d/00-qiime``
+
+with the following contents:
+
+```
+#!/bin/sh
+cat<<"EOF"
    ___      _____  _____  ____    ____  ________
  .'   `.   |_   _||_   _||_   \  /   _||_   __  |
 /  .-.  \    | |    | |    |   \/   |    | |_ \_|
@@ -79,6 +89,10 @@ To print configuration and version info for QIIME and its dependencies, run:
     print_qiime_config.py
 
 Current System Stats:
+
+EOF
+
+landscape-sysinfo | grep -iv 'graph this data'
 ```
 
 Acknowledgements
