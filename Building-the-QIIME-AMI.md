@@ -3,7 +3,7 @@ Building the QIIME AMI (i.e., the QIIME Amazon Virtual Machine)
 
 1. We begin with the StarCluster base x86_64 AMI. The latest StarCluster AMI can be found on the [StarCluster website](http://star.mit.edu/cluster/). For QIIME 1.9.0, we used ``ami-765b3e1f``. This is an Ubuntu 12.04 virtual machine.
 
-1. Next, we launch an instance of that AMI (since the Amazon interface changes, we're assuming that the reader knows how to do that). We launch an ``m1.large`` for building the instance, which provides sufficient CPU, memory and storage for building and testing QIIME 1.9.0. Then, log into that instance over ``ssh``. 
+1. Next, we launch an instance of that AMI (since the Amazon interface changes, we're assuming that the reader knows how to do that). We launch an ``m1.large`` for building the instance, which provides sufficient CPU, memory and storage for building and testing QIIME 1.9.0. Log into that instance over ``ssh``. 
 
 1. Add a repository in order to obtain a newer version of R than is available by default on the system:
 
@@ -29,11 +29,6 @@ step):
 
     ```
     sudo apt-get --force-yes -y install python-dev libncurses5-dev libssl-dev libzmq-dev libgsl0-dev openjdk-6-jdk libxml2 libxslt1.1 libxslt1-dev ant git subversion build-essential zlib1g-dev libpng12-dev libfreetype6-dev mpich2 libreadline-dev gfortran unzip libmysqlclient18 libmysqlclient-dev ghc sqlite3 libsqlite3-dev libc6-i386 libbz2-dev tcl-dev tk-dev r-base r-base-dev libatlas-dev libatlas-base-dev liblapack-dev swig libhdf5-serial-dev
-    ```
-
-1. Install QIIME's requisite R packages:
-
-    ```
     echo "options(warn=2); install.packages(c('randomForest', 'optparse', 'vegan', 'biom', 'ape', 'RColorBrewer'), repos='http://cran.r-project.org')" | sudo R --slave --vanilla
     echo "options(warn=2); source('http://bioconductor.org/biocLite.R'); biocLite(c('metagenomeSeq', 'DESeq2'))" | sudo R --slave --vanilla
     ```
@@ -95,7 +90,7 @@ step):
     sed -i "s/# c.NotebookApp.password = u''/c.NotebookApp.password = u'sha1:8f4908e22921:69d3122a66fba11bf1922b116fbb290c1ffec501'/" ~/.ipython/profile_default/ipython_notebook_config.py
     ```
 
-1. The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance). To do this, first remove the StarCluster message of the day (we instead credit StarCluster in ours):
+1. The following text should be included as the message of the day (so it is printed when users log into a QIIME virtual machine instance). To do this, first remove the StarCluster message of the day (we instead credit StarCluster in ours):
 
     ```
     sudo rm /etc/update-motd.d/00-starcluster
@@ -120,6 +115,7 @@ step):
     Getting help: help.qiime.org
     QIIME script index: scripts.qiime.org
     QIIME workshops: workshops.qiime.org
+    QIIME help videos: videos.qiime.org
     StarCluster (building AWS-based clusters): star.mit.edu/cluster
     IPython, and the IPython Notebook: ipython.org
     Software Carpentry (educational resources for Linux and scientific computing):
