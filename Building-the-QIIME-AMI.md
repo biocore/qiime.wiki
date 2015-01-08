@@ -150,7 +150,7 @@ step):
 
     This command should only have a single failure for usearch. Be sure that no warnings are printed in the output (we saw warnings at the top of the output when testing the release candidate).
 
-    Next, run scikit-bio's test suite (this caught some installation errors while testing the release candidate):
+    Next, run [scikit-bio](http://scikit-bio.org/)'s test suite (this caught some installation errors while testing the release candidate):
 
     ```
     nosetests skbio --with-doctest -s -I DONOTIGNOREANYTHING
