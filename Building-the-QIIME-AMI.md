@@ -41,7 +41,7 @@ step):
 1. Perform a base QIIME install:
 
    ```
-   sudo pip install distribute numpy numexpr --upgrade
+   sudo pip install distribute numpy numexpr matplotlib --upgrade
    sudo pip install qiime
    ```
 
