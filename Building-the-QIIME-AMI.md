@@ -79,6 +79,11 @@ step):
     ```
     mkdir ~/temp
     sed -i -e's/temp_dir\t\/tmp\//temp_dir\t$HOME\/temp\//' /qiime_software/qiime_config
+    
+    # These next commands won't be necessary once qiime-deploy has been updated to not set these values.
+    sed -i -e's/^pynast_template_alignment_fp.*//' /qiime_software/qiime_config
+    sed -i -e's/^assign_taxonomy_reference_seqs_fp.*//' /qiime_software/qiime_config
+    sed -i -e's/^assign_taxonomy_id_to_taxonomy_fp.*//' /qiime_software/qiime_config
     ```
 
 1. Set up IPython Notebook server to be accessible from a web browser (modified from instructions in [#1367](https://github.com/biocore/qiime/issues/1367)):
@@ -135,6 +140,8 @@ step):
     landscape-sysinfo | grep -iv 'graph this data'
     ```
 
+    Log out and log back in.
+
 1. Before finalizing the instance and creating the AMI, run `print_qiime_config.py` to ensure that everything is installed correctly:
 
     ```
@@ -163,7 +170,7 @@ step):
 1. Remove history (this must be the final step before creating the AMI with StarCluster):
 
     ```
-    rm -rf ~/.bash_history ~/.viminfo ~/temp/*
+    rm -rf ~/.bash_history ~/.viminfo ~/.lesshst ~/temp/*
     ```
 
 1. Logout and create the AMI with [`starcluster ebsimage`](http://star.mit.edu/cluster/docs/0.93.3/manual/create_new_ami.html#creating-an-ebs-backed-ami). Using StarCluster is important because it cleans up private information that will be stored on the instance, such as your public key. **WARNING: This will prevent you (and anyone else) from ever logging into this instance again!**
