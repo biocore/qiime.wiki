@@ -48,7 +48,7 @@ step):
 Message of the day
 ------------------
 
-The following text should be included as the message of the day (so it is printed when user's boot a new QIIME virtual machine instance):
+The following text should be included as the message of the day (so it is printed when users boot a new QIIME virtual machine instance):
 
 ```
    ___      _____  _____  ____    ____  ________
