@@ -1,4 +1,5 @@
-These notes describe how we build the QIIME AMI (i.e., the QIIME Amazon Virtual Machine).
+Building the QIIME AMI (i.e., the QIIME Amazon Virtual Machine)
+---------------------------------------------------------------
 
 1. We begin with the StarCluster base x86_64 AMI. The latest StarCluster AMI can be found on the [StarCluster website](http://star.mit.edu/cluster/). For QIIME 1.9.0, we used ``ami-765b3e1f``. This is an Ubuntu 12.04 virtual machine.
 
@@ -44,6 +45,7 @@ step):
 
     ```
     echo "options(warn=2); install.packages(c('randomForest', 'optparse', 'vegan', 'biom', 'ape', 'RColorBrewer'), repos='http://cran.r-project.org')" | sudo R --slave --vanilla
+    echo "options(warn=2); source('http://bioconductor.org/biocLite.R'); biocLite(c('metagenomeSeq', 'DESeq2'))" | sudo R --slave --vanilla
     ```
 
 Acknowledgements
