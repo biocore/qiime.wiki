@@ -79,6 +79,10 @@ step):
     sudo pip install h5py
     ```
 
+mkdir /qiime_software/.bash_completion.d
+pyqi make-bash-completion --command-config-module biom.interfaces.optparse.config --driver-name biom -o /qiime_software/.bash_completion.d/biom
+echo -e '\nfor f in /qiime_software/.bash_completion.d/*;\ndo\n    source $f;\ndone' | sudo tee -a /etc/profile
+
 Message of the day
 ------------------
 
