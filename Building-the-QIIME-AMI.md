@@ -65,6 +65,9 @@ step):
     python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-dev/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
     ```
 
+sed -i '$ d' ~/.bashrc
+echo -e '\nSOFTWARE_HOME=/qiime_software\n. $SOFTWARE_HOME/activate.sh' | sudo tee -a /etc/profile
+
 Message of the day
 ------------------
 
