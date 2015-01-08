@@ -89,6 +89,31 @@ mkdir ~/temp
 edit /qiime_software/qiime_config
 change temp_dir line to: temp_dir        $HOME/temp/
 
+ipython profile create
+edit ~/.ipython/profile_default/ipython_notebook_config.py, replace:
+
+# c.NotebookApp.ip = 'localhost'
+
+with:
+
+c.NotebookApp.ip = '*'
+
+replace:
+
+# c.NotebookApp.open_browser = True
+
+with:
+
+c.NotebookApp.open_browser = False
+
+replace:
+
+# c.NotebookApp.password = u''
+
+with:
+
+c.NotebookApp.password = u'sha1:8f4908e22921:69d3122a66fba11bf1922b116fbb290c1ffec501'
+
 Message of the day
 ------------------
 
