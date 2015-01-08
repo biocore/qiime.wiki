@@ -85,6 +85,10 @@ echo -e '\nfor f in /qiime_software/.bash_completion.d/*;\ndo\n    source $f;\nd
 
 sudo pip install --upgrade ipython[all]
 
+mkdir ~/temp
+edit /qiime_software/qiime_config
+change temp_dir line to: temp_dir        $HOME/temp/
+
 Message of the day
 ------------------
 
