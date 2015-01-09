@@ -1,3 +1,15 @@
+Learning QIIME
+--------------
+
+Start with the [QIIME tutorials](http://qiime.org/tutorials/index.html). 
+
+See the [QIIME script index](http://scripts.qiime.org) to get a list of the available QIIME scripts and their help text. You can also call any script with the ``-h`` option to see its help text.
+
+Attend a QIIME workshop, or get in touch about hosting a QIIME workshop. See the [QIIME workshop page](http://workshops.qiime.org) for upcoming workshops and details about hosting a workshop at your location.
+
+Getting help with QIIME
+-----------------------
+
 The QIIME Forum is your primary resource for getting help with QIIME. You should begin by searching the QIIME Forum to see if your question has already been answered. If not, you should post a new question. There are a few steps you can take when asking a question on the QIIME forum to help get the quickest response.
 
 ### Step 1
@@ -33,4 +45,9 @@ in the terminal, and paste all of the text that is printed into the e-mail to us
 If this seems like a lot of work to do before sending us a message, remember that we will end up asking you for it anyway at some point. By not having to wait for us to bounce questions back to you, you get your answer faster, and putting it together will help you improve your skills at debugging command line application issues. We find that in a lot of cases, running through step 1 above allows the user to figure out what the problem is on their own (e.g., a file ending with ``.fasta`` is not really a fasta file). Finally, the less time that we spend on support, the more time we can spend on new features in QIIME and our own research.
 
 ### Sending files to the QIIME developers
-[Dropbox](https://www.dropbox.com/) (OS X/Windows/Linux) is a convenient (and free!) tool for sharing small data sets. See their help on [publicly sharing files](https://www.dropbox.com/help/20). This will allow you to publicly share a zip file, for example.  
+[Dropbox](https://www.dropbox.com/) (OS X/Windows/Linux) is a convenient (and free!) tool for sharing small data sets. See their help on [publicly sharing files](https://www.dropbox.com/help/20). This will allow you to publicly share a zip file, for example.
+
+Reporting bugs and requesting new features
+------------------------------------------
+
+Bugs and feature requests should be posted to the [QIIME issue tracker](http://github.com/qiime/qiime/issues). 
