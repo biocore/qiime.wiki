@@ -1,11 +1,11 @@
 Learning QIIME
 --------------
 
-Start with the [QIIME tutorials](http://qiime.org/tutorials/index.html). 
+To get started with learning QIIME, you should begin with the [QIIME tutorials](http://qiime.org/tutorials/index.html). 
 
-See the [QIIME script index](http://scripts.qiime.org) to get a list of the available QIIME scripts and their help text. You can also call any script with the ``-h`` option to see its help text.
+Once you've worked through the *Getting Started* tutorials, you can begin to branch out to some of the additional functionality. You can browse the available QIIME scripts in the [QIIME script index](http://scripts.qiime.org), which provides links to their help text. Most of the QIIME scripts contain usage examples that are based on real data. To try these usage examples, you can download the files from the corresponding directory in [``qiime_test_data``](https://github.com/biocore/qiime/tree/master/qiime_test_data). These files can also serve as examples of what your input files should look like. The same help text that is linked from the [QIIME script index](http://scripts.qiime.org) is also available by calling a QIIME script with the ``-h`` option (for example ``print_qiime_config.py -h``).
 
-Attend a QIIME workshop, or get in touch about hosting a QIIME workshop. See the [QIIME workshop page](http://workshops.qiime.org) for upcoming workshops and details about hosting a workshop at your location.
+If you'd like some in-person time with the QIIME developers, where you can learn about QIIME and microbial community analysis and gain hands-on experience with QIIME, you can attend a QIIME workshop or get in touch about hosting an official QIIME workshop at your location. See the [QIIME workshop page](http://workshops.qiime.org) for details.
 
 Getting help with QIIME
 -----------------------
