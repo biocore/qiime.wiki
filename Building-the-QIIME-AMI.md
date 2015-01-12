@@ -53,7 +53,7 @@ step):
     cd qiime-deploy
     ```
 
-1. Run [``qiime-deploy``](https://github.com/qiime/qiime-deploy). If this fails, try re-running it as sometimes package downloads may timeout, etc. Note that as of this writing, qiime-deploy pulls the full Greengenes database, which is 3.4GB uncompressed. This is no longer needed by QIIME (since the development of [qiime-default-reference](github.com/biocore/qiime-default-reference)), so if ``gg_otus`` is the only package that fails, you can move on.
+1. Run [``qiime-deploy``](https://github.com/qiime/qiime-deploy). If this fails, try re-running it as sometimes package downloads may timeout, etc.:
 
     ```
     python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-dev/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
@@ -78,12 +78,9 @@ step):
 
     ```
     mkdir ~/temp
+
+    # TODO: qiime-deploy no longer adds a temp_dir line. Need to update this command to *add* a new line instead of search/replace.
     sed -i -e's/temp_dir\t\/tmp\//temp_dir\t$HOME\/temp\//' /qiime_software/qiime_config
-    
-    # These next commands won't be necessary once qiime-deploy has been updated to not set these values.
-    sed -i -e's/^pynast_template_alignment_fp.*//' /qiime_software/qiime_config
-    sed -i -e's/^assign_taxonomy_reference_seqs_fp.*//' /qiime_software/qiime_config
-    sed -i -e's/^assign_taxonomy_id_to_taxonomy_fp.*//' /qiime_software/qiime_config
     ```
 
 1. Set up IPython Notebook server to be accessible from a web browser (modified from instructions in [#1367](https://github.com/biocore/qiime/issues/1367)):
