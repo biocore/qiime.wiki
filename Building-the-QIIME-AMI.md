@@ -78,9 +78,7 @@ step):
 
     ```
     mkdir ~/temp
-
-    # TODO: qiime-deploy no longer adds a temp_dir line. Need to update this command to *add* a new line instead of search/replace.
-    sed -i -e's/temp_dir\t\/tmp\//temp_dir\t$HOME\/temp\//' /qiime_software/qiime_config
+    echo -e 'temp_dir\t$HOME/temp/' >> /qiime_software/qiime_config
     ```
 
 1. Set up IPython Notebook server to be accessible from a web browser (modified from instructions in [#1367](https://github.com/biocore/qiime/issues/1367)):
