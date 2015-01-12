@@ -166,7 +166,7 @@ step):
     python qiime-1.9.0/tests/all_tests.py
     ```
 
-    All tests except for those related to usearch, sfffile, and sffinfo **must** pass.
+    All tests except for those related to usearch, sfffile, sffinfo, and torque **must** pass.
 
 1. Remove history (this must be the final step before creating the AMI with StarCluster):
 
