@@ -135,6 +135,12 @@ step):
     landscape-sysinfo | grep -iv 'graph this data'
     ```
 
+    Add execute permissions to the file since it is a script:
+
+    ```
+    sudo chmod a+x /etc/update-motd.d/00-qiime
+    ```
+
     Log out and log back in.
 
 1. Before finalizing the instance and creating the AMI, run `print_qiime_config.py` to ensure that everything is installed correctly:
