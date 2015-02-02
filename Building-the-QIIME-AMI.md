@@ -56,7 +56,7 @@ step):
 1. Run [``qiime-deploy``](https://github.com/qiime/qiime-deploy). If this fails, try re-running it as sometimes package downloads may timeout, etc.:
 
     ```
-    python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-dev/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
+    python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-1.9.0/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
     ```
 
 1. Adding sourcing of the QIIME activation script to ``/etc/profile``:
