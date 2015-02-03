@@ -198,6 +198,8 @@ step):
 
 1. Update the [QIIME resources page](http://qiime.org/home_static/dataFiles.html) to include the new AMI.
 
+1. Notify users via email, blog post, forum post, Twitter, etc.
+
 Acknowledgements
 ----------------
 This document was initially derived from our [AMI release notes](https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit?usp=sharing) and the [qiime-deploy README.md](https://github.com/qiime/qiime-deploy/blob/master/README.md).
