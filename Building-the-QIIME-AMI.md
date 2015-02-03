@@ -177,7 +177,7 @@ step):
 1. Logout and create the AMI with [`starcluster ebsimage`](http://star.mit.edu/cluster/docs/0.93.3/manual/create_new_ami.html#creating-an-ebs-backed-ami). Using StarCluster is important because it cleans up private information that will be stored on the instance, such as your public key. **WARNING: This will prevent you (and anyone else) from ever logging into this instance again!**
 
     ```
-    starcluster ebsimage <instance ID> <image name>
+    starcluster ebsimage <instance ID> qiime-190
     ```
 
 Acknowledgements
