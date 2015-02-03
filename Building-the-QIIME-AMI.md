@@ -180,6 +180,8 @@ step):
     starcluster ebsimage <instance ID> qiime-190
     ```
 
+1. From the AWS console, terminate the instance.
+
 Acknowledgements
 ----------------
 This document was initially derived from our [AMI release notes](https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit?usp=sharing) and the [qiime-deploy README.md](https://github.com/qiime/qiime-deploy/blob/master/README.md).
