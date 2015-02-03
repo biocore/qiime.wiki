@@ -190,7 +190,7 @@ step):
 
 1. Following the instructions [here](http://qiime.org/tutorials/working_with_aws.html#using-qiime-with-starcluster), use [StarCluster](http://star.mit.edu/cluster/) to start a small cluster (e.g., 3 nodes) with the new AMI.
 
-1. Test out a couple parallel QIIME commands. For example, you could run the commands in the [Illumina overview tutorial](http://qiime.org/tutorials/illumina_overview_tutorial.html) through the OTU picking step. Be sure to pass `-aO <n>` to the parallel commands, and make sure that jobs are being submitted to the queue (e.g., using `qstat` to monitor the queue and `htop` to monitor the processes running on the worker nodes).
+1. Test out a few QIIME commands, including serial and parallel commands. For example, you could run the commands in the [Illumina overview tutorial](http://qiime.org/tutorials/illumina_overview_tutorial.html) through the OTU picking step. Be sure to pass `-aO <n>` to the parallel commands, and make sure that jobs are being submitted to the queue (e.g., using `qstat` to monitor the queue and `htop` to monitor the processes running on the worker nodes). Test submitting jobs (parallel and/or serial) to the queue using `start_parallel_jobs_sc.py`, as well as running commands directly on the master node.
 
 1. Using StarCluster, terminate the cluster.
 
