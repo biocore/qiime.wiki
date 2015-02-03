@@ -182,6 +182,22 @@ step):
 
 1. From the AWS console, terminate the instance.
 
+1. Tag the new AMI and corresponding snapshot to indicate it is the QIIME 1.9.0 AMI.
+
+1. Start a new instance using the AMI you just created. Follow the instructions in the [QIIME AWS tutorial](http://qiime.org/tutorials/working_with_aws.html) to start an IPython Notebook server. Make sure that you can log in to the server from a web browser and that running QIIME commands works as expected (e.g., `print_qiime_config.py`).
+
+1. From the AWS console, terminate the instance.
+
+1. Following the instructions [here](http://qiime.org/tutorials/working_with_aws.html#using-qiime-with-starcluster), use [StarCluster](http://star.mit.edu/cluster/) to start a small cluster (e.g., 3 nodes) with the new AMI.
+
+1. Test out a couple parallel QIIME commands. For example, you could run the commands in the [Illumina overview tutorial](http://qiime.org/tutorials/illumina_overview_tutorial.html) through the OTU picking step. Be sure to pass `-aO <n>` to the parallel commands, and make sure that jobs are being submitted to the queue (e.g., using `qstat` to monitor the queue and `htop` to monitor the processes running on the worker nodes).
+
+1. Using StarCluster, terminate the cluster.
+
+1. Once done testing, make the AMI public (so that it is available under *Community AMIs*).
+
+1. Update the [QIIME resources page](http://qiime.org/home_static/dataFiles.html) to include the new AMI.
+
 Acknowledgements
 ----------------
 This document was initially derived from our [AMI release notes](https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit?usp=sharing) and the [qiime-deploy README.md](https://github.com/qiime/qiime-deploy/blob/master/README.md).
