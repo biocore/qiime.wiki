@@ -17,7 +17,7 @@ Antonio Gonzalez (antgonza@gmail.com) and Greg Caporaso (gregcaporaso@gmail.com)
 
 # Upcoming and past QIIME workshop
 
-There may be a QIIME workshop near you sometime soon. You can [see this list](https://docs.google.com/spreadsheet/ccc?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&usp=sharing) of the current and past QIIME workshops. Public workshops (where you can apply to attend) are highlighted. 
+There may be a QIIME workshop near you sometime soon. You can [see this list](https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&output=html) of the current and past QIIME workshops. Public workshops (where you can apply to attend) are highlighted. 
 
 # What people are saying
 
