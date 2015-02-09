@@ -19,7 +19,9 @@ Antonio Gonzalez (antgonza@gmail.com) and Greg Caporaso (gregcaporaso@gmail.com)
 
 There may be a QIIME workshop near you sometime soon. You can [see this list](https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&output=html) of the current and past QIIME workshops. Public workshops (where you can apply to attend) are highlighted. 
 
-# What people are saying
+# Feedback from prior workshop attendees
+
+The following is some feedback we've received on past QIIME workshops:
 
 > "Your workshop was one of the very best I've ever attended. I also enjoyed hearing about all the new things you are developing for your already great platform---and to have you take us under the hood! I am certain that qiime will be used soon for a number of interesting projects by our RCNers."
 
