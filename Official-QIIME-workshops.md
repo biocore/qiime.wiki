@@ -17,4 +17,23 @@ Antonio Gonzalez (antgonza@gmail.com) and Greg Caporaso (gregcaporaso@gmail.com)
 
 # Upcoming and past QIIME workshop
 
-There may be a QIIME workshop near you sometime soon. You can [see this list](https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&range=A1&output=html&widget=true) of the current and past QIIME workshops. Public workshops (where you can apply to attend) are highlighted. 
+There may be a QIIME workshop near you sometime soon. You can [see this list](https://docs.google.com/spreadsheet/ccc?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&usp=sharing) of the current and past QIIME workshops. Public workshops (where you can apply to attend) are highlighted. 
+
+# What people are saying
+
+> "Your workshop was one of the very best I've ever attended. I also enjoyed hearing about all the new things you are developing for your already great platform---and to have you take us under the hood! I am certain that qiime will be used soon for a number of interesting projects by our RCNers."
+
+> -Prof. Susan Brawley, University of Maine (following NSF Porphyra RCN at Acadia National Park, Oct 2014)
+
+***
+
+> "Very informative, we got to meet the developer[s] of the software."
+
+> "I really like the workshop arrangement including, sufficient and sound description about microbial community analysis methods and tools and hands-on exercises."
+
+> "Great for both beginners and those who have been struggling with the program. Good student:teacher ratio."
+
+> "Everything was good, they covered such a huge material in that short time."
+
+> -Anonymous student feedback from the Soil Science Society of America QIIME workshop (Long Beach, CA, Nov 2014)
+
