@@ -39,3 +39,9 @@ The following is some feedback we've received on past QIIME workshops:
 
 > -Anonymous student feedback from the Soil Science Society of America QIIME workshop (Long Beach, CA, Nov 2014)
 
+***
+> "[I]t was a great course, very absorbing and fun learning. [M]any questions were answered and most doubts cleared. [L]ooking forward for many more courses of this type."
+
+> "Dr. Gonzalez was a fantastic instructor. It would be excellent to have him back. Additionally, microbial modeling courses in the future would be very useful as it is a burgeoning area of research, and there is limited local expertise at CUMC/NYC."
+
+> Anonymous student feedback from the Microbial Communities Profiling via QIIME workshop (NYC, NY, 2014)
