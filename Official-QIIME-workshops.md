@@ -8,12 +8,12 @@ If you are interested in hosting an official QIIME workshop (for example, at you
 
 # Hosting an official QIIME workshops
 Antonio Gonzalez (antgonza@gmail.com) and Greg Caporaso (gregcaporaso@gmail.com) are currently organizing the official QIIME workshops. If you are interested in hosting one, or in becoming a QM, you should contact them. If you're interested in hosting a workshop, please include the following information in your message:    
-*. Would this be a dedicated QIIME workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
-*. What is goal of the workshop (for example, for students to develop an understanding of QIIME's algorithms or pipelines, to assist students with analyzing their own data, to instruct students interested in software development, etc)?
-*. How many participants are you expecting?
-*. Do the participants have their own datasets? If so, what sequencing platform are they using? Will they be bringing data with them to the workshop?
-*. Do the participants typically work with amplicon survey (i.e., 16S rRNA, ITS, ...) data, or whole community shotgun data? If amplicon data, what genes and primers do they use?
-*. What kind of computer resources do you have that would be available during the workshop?
+* Would this be a dedicated QIIME workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
+* What is goal of the workshop (for example, for students to develop an understanding of QIIME's algorithms or pipelines, to assist students with analyzing their own data, to instruct students interested in software development, etc)?
+* How many participants are you expecting?
+* Do the participants have their own datasets? If so, what sequencing platform are they using? Will they be bringing data with them to the workshop?
+* Do the participants typically work with amplicon survey (i.e., 16S rRNA, ITS, ...) data, or whole community shotgun data? If amplicon data, what genes and primers do they use?
+* What kind of computer resources do you have that would be available during the workshop?
 
 # Upcoming and past QIIME workshop
 
