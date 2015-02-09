@@ -1,8 +1,8 @@
 # About official QIIME workshops
 
-Official QIIME workshops are led by the QIIME Masters (QM). A QM is developer or expert who is the lead moderator on the [QIIME forum](http://forum.qiime.org) for 2 weeks, approximately 2 times per year. This commitment requires that the QM read and reply (or delegate replies) to all incoming forum questions (currently around 1000 emails per month), so greatly increases their knowledge of QIIME and common issues with QIIME. After serving as a QM, they are experts not only in QIIME's algorithms and pipelines, but also in know how to troubleshoot software and methodological problems. The full list of QIIME Masters and how many times they have been in charge of the forum are:
+Official QIIME workshops are led by the QIIME Masters (QM). A QM is developer or expert who is the lead moderator on the [QIIME forum](http://forum.qiime.org) for 2 weeks, approximately 2 times per year. This commitment requires that the QM read and reply (or delegate replies) to all incoming forum questions (currently around 1000 emails per month), so greatly increases their knowledge of QIIME and common issues with QIIME. After serving as a QM, they are experts not only in QIIME's algorithms and pipelines, but also in know how to troubleshoot software and methodological problems. 
 
-<iframe width='100%' height='500' frameborder='0' src='https://docs.google.com/spreadsheet/pub?key=0Al5I5SpinkP6dDcwekFNbkJPWEtRUVo4Wl9BTUdMWnc&single=true&gid=0&range=A1%3AE5&output=html&widget=true'></iframe>
+The full list of current and past QIIME Masters is [here](https://docs.google.com/spreadsheet/pub?key=0Al5I5SpinkP6dDcwekFNbkJPWEtRUVo4Wl9BTUdMWnc&single=true&gid=0&range=A1%3AE5&output=html&widget=true). 
 
 If you are interested in hosting an official QIIME workshop (for example, at your university or at a conference) you'll need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. The cost per day for each QM is $1000USD, plus their travel, lodging and meal expenses. Under special circumstances we may be able to reduce the cost per day.
 
@@ -17,4 +17,4 @@ Antonio Gonzalez (antgonza@gmail.com) and Greg Caporaso (gregcaporaso@gmail.com)
 
 # Upcoming and past QIIME workshop
 
-<iframe width='100%' height='300' frameborder='0' src='https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&range=A1&output=html&widget=true'></iframe>
+There may be a QIIME workshop near you sometime soon. You can [see this list](https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&range=A1&output=html&widget=true) of the current and past QIIME workshops. Public workshops (where you can apply to attend) are highlighted. 
