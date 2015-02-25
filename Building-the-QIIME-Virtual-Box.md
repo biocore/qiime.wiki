@@ -3,3 +3,4 @@ https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/
 sudo apt-get install python-setuptools
 
 sudo pip install numpy before the pip install --upgrade command in step 7
+
