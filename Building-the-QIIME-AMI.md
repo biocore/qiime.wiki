@@ -41,6 +41,13 @@ step):
    sudo pip install qiime
    ```
 
+1. Add a matplotlib config file to specify a non-GUI backend:
+
+   ```
+   mkdir -p /home/ubuntu/.config/matplotlib
+   echo 'backend : agg' > /home/ubuntu/.config/matplotlib/matplotlibrc
+   ```
+
 1. Prepare to run [``qiime-deploy``](https://github.com/qiime/qiime-deploy):
 
     ```
