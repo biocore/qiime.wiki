@@ -16,4 +16,4 @@ install chrome
 
 R libraries didn't get installed?
 
-
+grab latest doc/vb_files/Before_you_start directory from qiime github repo, save on the desktop
