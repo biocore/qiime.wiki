@@ -14,4 +14,6 @@ install chrome
 
 message of the day will get annoying in the terminal (plus, I don't think it displays in non-login shells). What's a better way to make this information accessible? 
 
+R libraries didn't get installed?
+
 
