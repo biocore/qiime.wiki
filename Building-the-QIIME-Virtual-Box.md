@@ -4,3 +4,5 @@ sudo apt-get install python-setuptools
 
 sudo pip install numpy before the pip install --upgrade command in step 7
 
+don't bother with changing the qiime temp dir
+
