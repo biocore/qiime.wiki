@@ -12,7 +12,7 @@ install chrome
 
 **IMPORTANT** ``/etc/profile`` isn't sourced by terminals (since they're not login shells). How should we handle this?
 
-message of the day will get annoying in the terminal (plus, I don't think it displays in non-login shells). What's a better way to make this information accessible? 
+~~message of the day will get annoying in the terminal (plus, I don't think it displays in non-login shells). What's a better way to make this information accessible?~~ I (Jai) put this content in 0.QIIME_version.txt, modified it slightly from the AMI version so that it makes sense in the context of the Virtual Box
 
 R libraries didn't get installed?
 
