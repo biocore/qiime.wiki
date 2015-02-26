@@ -1,10 +1,16 @@
 https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit#heading=h.6z0xc9nyb9le
 
-sudo apt-get install python-setuptools
+sudo apt-get install python-setuptools htop vim 
 
 sudo pip install numpy before the pip install --upgrade command in step 7
 
 don't bother with changing the qiime temp dir
 
 ipython notebook works, so skip that config
+
+install chrome
+
+**IMPORTANT** ``/etc/profile`` isn't sourced by terminals (since they're not login shells). How should we handle this?
+
+
 
