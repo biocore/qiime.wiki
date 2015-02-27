@@ -1,5 +1,45 @@
-Learning QIIME
---------------
+# Table of contents
+
+* [Useful resources](#Useful resources)
+* [Learning QIIME](#Learning QIIME)
+* [Getting help with QIIME](#Getting help with QIIME)
+* [Reporting bugs and requesting new features](#Reporting bugs and requesting new features)
+
+# Useful resources
+
+The following resources may be helpful when learning and using QIIME.
+
+## QIIME resources
+
+- QIIME homepage: [qiime.org](http://qiime.org)
+
+- QIIME script index: [scripts.qiime.org](http://scripts.qiime.org)
+
+- QIIME workshops: [workshops.qiime.org](http://workshops.qiime.org)
+
+- QIIME help videos: [videos.qiime.org](http://videos.qiime.org)
+
+To print configuration and version info for QIIME and its dependencies, run:
+    
+    print_qiime_config.py
+
+## Scientific computing resources
+
+- Software Carpentry (educational resources for Linux and scientific computing): [software-carpentry.org](http://software-carpentry.org)
+
+- StarCluster (building AWS-based clusters): [star.mit.edu/cluster](http://star.mit.edu/cluster)
+
+- IPython, and the IPython Notebook: [ipython.org](http://ipython.org)
+
+## Related projects
+
+- QIIME is powered by scikit-bio: [scikit-bio.org](http://scikit-bio.org)
+
+- Qiita, QIIME-powered microbiome data storage and analysis: [qiita.microbio.me](http://qiita.microbio.me)
+
+- biocore, collaboratively developed bioinformatics software: [github.com/biocore](http://github.com/biocore)
+
+# Learning QIIME
 
 To get started with learning QIIME, you should begin with the [QIIME tutorials](http://qiime.org/tutorials/index.html). 
 
@@ -7,8 +47,7 @@ Once you've worked through the *Getting Started* tutorials, you can begin to bra
 
 QIIME workshops offer the opportunity to learn from the QIIME developers in person, and typically cover QIIME and microbial community analysis, and provide an opportunity to gain hands-on experience with QIIME. Attending a QIIME workshop or hosting an official QIIME workshop at your location are excellent opportunities to get started with QIIME. See the [QIIME workshop page](http://workshops.qiime.org) for details.
 
-Getting help with QIIME
------------------------
+# Getting help with QIIME
 
 The [QIIME Forum](http://forum.qiime.org) is your primary resource for getting help with QIIME. Going to the QIIME Forum for help is much more efficient than contacting developers directly, as we have a large team of QIIME developers who regularly monitor the forum. **We try to respond to questions posted on the QIIME Forum within one work day. On the other hand, if you email a QIIME developer directly, it may take days or weeks to get a response.** Additionally, providing technical support for QIIME in a public forum allows us to reduce our support burden because other users can learn from our answers to your questions. This allows the developers to focus more time on improving QIIME and on our own research projects. 
 
@@ -53,7 +92,6 @@ If this seems like a lot of work to do before sending us a message, remember tha
 **Sending files to the QIIME developers**
 [Dropbox](https://www.dropbox.com/) (OS X/Windows/Linux) is a convenient (and free!) tool for sharing small data sets. See their help on [publicly sharing files](https://www.dropbox.com/help/20). This will allow you to publicly share a zip file, for example.
 
-Reporting bugs and requesting new features
-------------------------------------------
+# Reporting bugs and requesting new features
 
 If you think you've identified a bug in QIIME, you should post it to the [QIIME issue tracker](http://github.com/qiime/qiime/issues). If there is a feature that you're interested in seeing a future version of QIIME, the [QIIME issue tracker](http://github.com/qiime/qiime/issues) is also the place to post that. 
