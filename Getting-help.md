@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Useful resources](#Useful resources)
+* [Useful resources](#useful-resources)
 * [Learning QIIME](#Learning QIIME)
 * [Getting help with QIIME](#Getting help with QIIME)
 * [Reporting bugs and requesting new features](#Reporting bugs and requesting new features)
