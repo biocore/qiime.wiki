@@ -30,4 +30,7 @@ sudo rm -rf ~/.bash_history ~/.viminfo ~/.lesshst ~/temp/* /tmp/*
 
 if gui update manager is prompting for updates, run them, then restart
 
-for shrinking image, hold ESC key when booting VM
+for shrinking image, hold ESC key when booting VM. **these steps may not be necessary!**
+
+follow second option suggested by emperor in chrome
+
