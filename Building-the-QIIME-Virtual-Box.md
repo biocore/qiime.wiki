@@ -28,4 +28,6 @@ when doing final cleanup (step 17), also remove everything from /tmp and clear b
 sudo rm -rf ~/.bash_history ~/.viminfo ~/.lesshst ~/temp/* /tmp/*
 ``
 
-if gui update manager is prompting for updates, run them
+if gui update manager is prompting for updates, run them, then restart
+
+for shrinking image, hold ESC key when booting VM
