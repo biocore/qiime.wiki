@@ -14,6 +14,6 @@ install chrome
 
 ~~message of the day will get annoying in the terminal (plus, I don't think it displays in non-login shells). What's a better way to make this information accessible?~~ I (Jai) put this content in 0.QIIME_version.txt, modified it slightly from the AMI version so that it makes sense in the context of the Virtual Box
 
-R libraries didn't get installed?
+~~R libraries didn't get installed?~~
 
 grab latest doc/vb_files/Before_you_start directory from qiime github repo, save on the desktop
