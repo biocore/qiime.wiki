@@ -22,4 +22,8 @@ create empty ~/Desktop/before_you_start directory
 
 make chrome and firefox homepages point to help.qiime.org
 
-when doing final cleanup (step 17), also remove everything from /tmp and clear browsing data from firefox and chrome
+when doing final cleanup (step 17), also remove everything from /tmp and clear browsing data from firefox and chrome:
+
+``
+rm -rf ~/.bash_history ~/.viminfo ~/.lesshst ~/temp/*
+``
