@@ -1,9 +1,9 @@
 # Table of contents
 
 * [Useful resources](#useful-resources)
-* [Learning QIIME](#Learning QIIME)
-* [Getting help with QIIME](#Getting help with QIIME)
-* [Reporting bugs and requesting new features](#Reporting bugs and requesting new features)
+* [Learning QIIME](#learning-qiime)
+* [Getting help with QIIME](#getting-help-with-qiime)
+* [Reporting bugs and requesting new features](#reporting-bugs-and-requesting-new-features)
 
 # Useful resources
 
