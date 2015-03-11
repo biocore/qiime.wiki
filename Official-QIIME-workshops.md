@@ -7,7 +7,9 @@ The full list of current and past QIIME Masters is [here](https://docs.google.co
 If you are interested in hosting an official QIIME workshop (for example, at your university or at a conference) you'll need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. The cost per day for each QM is $1000USD, plus their travel, lodging and meal expenses. Under special circumstances we may be able to reduce the cost per day.
 
 # Hosting an official QIIME workshop
-Antonio Gonzalez (antgonza@gmail.com) and Greg Caporaso (gregcaporaso@gmail.com) are currently organizing the official QIIME workshops. If you are interested in hosting one, or in becoming a QM, you should contact them. If you're interested in hosting a workshop, please include the following information in your message:    
+Antonio Gonzalez and Greg Caporaso organize the official QIIME workshops. **If you are interested in hosting one, or in becoming a QM, you should contact them at qiime.workshops@gmail.com.**
+
+If you're interested in hosting a workshop, please include the following information in your message:    
 * Would this be a dedicated QIIME workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
 * What is goal of the workshop (for example, for students to develop an understanding of QIIME's algorithms or pipelines, to assist students with analyzing their own data, to instruct students interested in software development, etc)?
 * How many participants are you expecting?
