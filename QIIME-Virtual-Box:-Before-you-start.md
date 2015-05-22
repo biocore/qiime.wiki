@@ -7,19 +7,19 @@ Before getting started with QIIME, you should install the VirtualBox guest addit
 
 To install the guest additions:
 
-1. Release the mouse pointer from this window using either the left Command-key (Mac) or the right Control-key (Windows).
+1. Log into the Linux virtual machine, if you haven't. Remember the password is "qiime".
 
-2. Go to the VirtualBox menu and select Devices->Install Guest Additions... Click back into the Virtual Box, and then click 'Places' on the menu bar. Select VBOXADDITIONS_4.0.2_69518. (Note the name VBOXADDITIONS_4.0.2_69518 may differ depending on your version of VirtualBox.) A new window should appear in the virtual machine. Hit Open Autorun Prompt.
+2. Go to the VirtualBox menu and select "Devices" -> "Install Guest Additions CD Image". This brings up the Virtual Media Manager described in Section 5.3, “The Virtual Media Manager”. If your mouse is "trapped" in the virtual machine you can release the mouse pointer using either the left Command-key (Mac) or the right Control-key (Windows).
 
-3. Open a terminal by clicking on the black window with a > in the side menu bar of the virtual machine, and paste this command into the terminal:
-   ```
-   sudo /media/VBOXADDITIONS_4.0.2_69518/VBoxLinuxAdditions.run
-   ```
-   Again, the directory name VBOXADDITIONS_4.0.2_69518 may differ depending on your version of VirtualBox. You can run 'ls /media' to find the name of this directory. When prompted, enter the password: qiime
+3. If a new pop up window opens, just close it.
 
-4. When that command is finished running (i.e., you get a command prompt back), restart the virtual machine by clicking the power button to the right of the words 'Qiime User' in the upper right corner of the virtual machine window and then selecting 'Shut Down...'. Click 'Restart' when prompted.
+4. Open a terminal window in the virtual machine by clicking on the black window with a > in the side menu bar of the virtual machine.
 
-   After the Virtual Box restarts, you're ready to start using QIIME! Please visit www.qiime.org for documentation, tutorials, and other resources. For getting help with QIIME, please visit help.qiime.org.
+5. Run the installation in the terminal by typing: `sudo /media/VBOXADDITIONS_[your_version]/VBoxLinuxAdditions.run` and then hitting "Enter". When prompted, enter the password: "qiime". Note that VBOXADDITIONS_[your_version] will depend on the version of your VirtualBox. Thus, you should type `sudo /media/VBOXADDITIONS_` and then hit the tab key to autocomplete. Remember to hit tab twice if you want to see the options for autocomplete. Other option is to check the name of the mount by doing `ls /media`.
+
+6. When that command is finished running (i.e., you get a command prompt back), restart the virtual machine by clicking the power button to the right of the words "Qiime User" in the upper right corner of the virtual machine window and then selecting "Shut Down...". Click "Restart" when prompted.
+
+After the Virtual Box restarts, you're ready to start using QIIME! Please visit www.qiime.org for documentation, tutorials, and other resources. For getting help with QIIME, please visit help.qiime.org.
 
 # Fixing internet access in the Virtual Box
 If your virtual machine does not have Internet access, follow these steps:
