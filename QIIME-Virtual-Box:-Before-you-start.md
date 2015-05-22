@@ -5,6 +5,8 @@ To copy and paste to and from all applications except the terminal, use control-
 # Installing Guest Additions
 Before getting started with QIIME, you should install the VirtualBox guest additions. The guest additions are a set of applications that will be installed in the virtual machine to add convenient functionality, including enabling a larger display window.
 
+The following instructions were testing using version 4.3.28 of the VirtualBox. If these install instructions don't work, and you have an earlier version of VirtualBox, we recommend upgrading. If these install instructions don't work and you have a later version of VirtualBox, you can find the full install instructions in the [VirtualBox online documentation](https://www.virtualbox.org/manual/ch04.html#idp95340944).
+
 To install the guest additions:
 
 1. Start your QIIME virtual machine, if you haven't already. Remember that any time you're prompted for a password, the password will be ``qiime``.
