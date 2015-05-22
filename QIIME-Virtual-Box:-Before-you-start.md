@@ -7,17 +7,11 @@ Before getting started with QIIME, you should install the VirtualBox guest addit
 
 To install the guest additions:
 
-1. Log into the Linux virtual machine, if you haven't. Remember the password is ``qiime``.
+1. Start your QIIME virtual machine, if you haven't already. Remember that any time you're prompted for a password, the password will be ``qiime``.
 
-2. Go to the VirtualBox menu and select "Devices" -> "Install Guest Additions CD Image". This brings up *The Virtual Media Manager*, described in Section 5.3. If your mouse is "trapped" in the virtual machine you can release the mouse pointer using either the left Command-key (Mac) or the right Control-key (Windows).
+2. Go to the VirtualBox menu and select "Devices" -> "Install Guest Additions CD Image". This will bring up a window inside your virtual machine. Click the 'Run' button in this window, which will open a command terminal and print progress updates on the installation process.
 
-3. If a new pop up window opens, just close it.
-
-4. Open a terminal window in the virtual machine by clicking on the black icon with a ``>`` in the side menu bar of the virtual machine.
-
-5. Run the installation in the terminal by typing: ``sudo /media/VBOXADDITIONS_[your_version]/VBoxLinuxAdditions.run`` and then hitting "Enter". When prompted, enter ``qiime``. Note that the directory name ``VBOXADDITIONS_[your_version]`` will depend on the version of your VirtualBox (you can type ``sudo /media/VBOXADDITIONS_`` and then hit the ``tab`` key to autocomplete). Alternatively, you can determine the directory name by running ``ls /media`` and finding it in the resulting list of file and directory names.
-
-6. When that command is finished running (i.e., you get a command prompt back), restart the virtual machine by clicking the power button to the right of the username (``Qiime User``) in the upper right corner of the virtual machine window and then selecting ``Shut Down...``. Click ``Restart`` when prompted.
+3. When the installation completes (you'll get an update telling you it has completed in the terminal), restart the virtual machine by clicking the power button to the right of the username (``Qiime User``) in the upper right corner of the virtual machine window and then selecting ``Shut Down...``. Click ``Restart`` when prompted.
 
 After the Virtual Box restarts, you're ready to start using QIIME! Please visit www.qiime.org for documentation, tutorials, and other resources. For getting help with QIIME, please visit help.qiime.org.
 
