@@ -11,7 +11,7 @@ To install the guest additions:
 
 1. Start your QIIME virtual machine, if you haven't already. Remember that any time you're prompted for a password, the password will be ``qiime``.
 
-2. Go to the VirtualBox menu and select "Devices" -> "Install Guest Additions CD Image". This will bring up a window inside your virtual machine. Click the 'Run' button in this window, which will open a command terminal and print progress updates on the installation process.
+2. Go to the VirtualBox menu and select ``Devices > Install Guest Additions CD Image``. This will bring up a window inside your virtual machine. Click the ``Run`` button in this window, which will open a command terminal and print progress updates on the installation process.
 
 3. When the installation completes (you'll get an update telling you it has completed in the terminal), restart the virtual machine by clicking the power button to the right of the username (``Qiime User``) in the upper right corner of the virtual machine window and then selecting ``Shut Down...``. Click ``Restart`` when prompted.
 
