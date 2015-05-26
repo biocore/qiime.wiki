@@ -92,14 +92,20 @@ If you run into serious issues where students can't execute certain steps of the
 
 Students sometimes will need a completion certificate when they process their reimbursements. The text below has been adapted based on the information that students often need. You can adapt this text, or write your own to provide this documentation. You should send to students as a PDF on an as-needed basis. 
 
-> [Letterhead from your primary affiliation]
-> 
-> [your name, title, and contact information]
-> 
-> Dear Participant,
->
-> Thank you for registering for the QIIME workshop in [location] on [date] (cost of $[cost] USD). This document confirms that you paid in full, attended the whole workshop, participated fully, and completed all the exercises satisfactorily. We hope the skills you learned are useful for your ongoing studies.
->  
-> All the best,
-> [Image of your signature]
-> [your name] (on behalf of the organizers)
+```
+[Letterhead from your primary affiliation]
+ 
+[your name, title, and contact information]
+ 
+Dear Participant,
+
+Thank you for registering for the QIIME workshop in [location] on [date] 
+(cost of $[cost] USD). This document confirms that you paid in full, attended 
+the whole workshop, participated fully, and completed all the exercises
+satisfactorily. We hope the skills you learned are useful for your ongoing
+studies.
+  
+All the best,
+[Image of your signature]
+[your name] (on behalf of the organizers)
+```
