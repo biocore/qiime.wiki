@@ -35,7 +35,7 @@ You should now be able to access the IPython Notebook servers on the AWS instanc
 
 ## Information for students
 
-You'll want to make the following information available to all students in the class. I often do this by publishing a google doc, and creating a shortened [bit.ly](bitly.com) link which I write on the board. For example, see http://bit.ly/anl-soils-2013, which is a published Google Doc. This makes it easy to drop extra text in the document as necessary through-out the workshop.
+You'll want to make the following information available to all students in the class. I often do this by publishing a google doc, and creating a shortened [bit.ly](bitly.com) link which I write on the board. For example, see http://bit.ly/acadia-rcn-qiime, which is a published Google Doc. This makes it easy to drop extra text in the document as necessary through-out the workshop.
 
 ```
 Workshop schedule:
