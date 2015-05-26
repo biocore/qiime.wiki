@@ -36,7 +36,7 @@ mkdir --mode a+rwx /mnt/workshop
 cd /mnt/workshop
 ```
 
-You'll next follow the instructions for [connecting to the EC2 instances using the IPython Notebook](http://qiime.org/tutorials/working_with_aws.html#connecting-to-your-qiime-ec2-instance-using-the-ipython-notebook), but **be sure to start the notebook server from the directory you just created: ``/mnt/workshop``**. 
+You'll next follow the instructions for [connecting to the EC2 instances using the IPython Notebook](http://qiime.org/tutorials/working_with_aws.html#connecting-to-your-qiime-ec2-instance-using-the-ipython-notebook), but **be sure to start the notebook server from the directory you just created (``/mnt/workshop``) and to be running as the ``ubuntu`` user when starting the notebook server**. 
 
 You should now be able to access the IPython Notebook servers on the AWS instances. Confirm this by opening each via its URL. You should then load [illumina_overview_tutorial_workshop_template.ipynb](https://github.com/biocore/qiime/blob/1.9.1/examples/ipynb/illumina_overview_tutorial_workshop_template.ipynb) on each instance, as students will start by creating a copy of this notebook. It's a good idea to keep a copy of this notebook on your local desktop as well, as someone may accidentally delete or edit the copy that you load on to the instance. 
 
