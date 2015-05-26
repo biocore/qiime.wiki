@@ -25,7 +25,7 @@ make chrome and firefox homepages point to help.qiime.org
 when doing final cleanup (step 17), also remove everything from /tmp and clear browsing data from firefox and chrome:
 
 ``
-sudo rm -rf ~/.bash_history ~/.viminfo ~/.lesshst ~/temp/* /tmp/*
+sudo rm -rf /home/ubuntu/.bash_history /home/ubuntu/.viminfo /home/ubuntu/.lesshst /home/ubuntu/temp/* /tmp/*
 ``
 
 if gui update manager is prompting for updates, run them, then restart
