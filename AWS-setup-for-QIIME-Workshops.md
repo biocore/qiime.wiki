@@ -1,0 +1,9 @@
+This document describes how to set up AWS instances for use in a QIIME workshop. These instructions are written for QIIME 1.9.1, and assume that users will be working through the Illumina Overview Tutorial using a Jupyter (IPython) Notebook server running on AWS. Other analyses are possible using this setup, so these instructions are a good starting point whenever you want to teach QIIME 1.9.1. 
+
+# Before the workshop begins
+
+Before the workshop begins you'll want to boot up all of the AWS instances that you'll use, and test the full tutorial using the same network that the students will be using. This will help you to identify any connectivity issues, etc. Conference and university "guest" networks often will not have port 22 open for ``ssh`` connections. If ``ssh`` connectivity is important for your workshop, be sure to figure out if this will be an issue. If you're only using the IPython notebook, ``ssh`` is not necessary. 
+
+You should start one m2.4xlarge instance per ~15 workshop participants to avoid having connections to the notebook be rejected. We also recommend starting a dedicated instance for the instructor - that way if connections get rejected for some users it doesn’t affect the instructors presentation.
+
+Start your instances via the AWS interface, following the instructions in QIIME's [Working with AWS](http://qiime.org/tutorials/working_with_aws.html) documentation. Be sure to configure the security group to allow for use of the IPython Notebook, [as described here](http://qiime.org/tutorials/working_with_aws.html#security-group). Once the instances are running, you'll need to follow the instructions for [connecting to the EC2 instances using the IPython Notebook](http://qiime.org/tutorials/working_with_aws.html#connecting-to-your-qiime-ec2-instance-using-the-ipython-notebook). 
