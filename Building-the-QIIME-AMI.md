@@ -170,7 +170,13 @@ step):
     cd ~/temp
     wget https://pypi.python.org/packages/source/q/qiime/qiime-1.9.1.tar.gz
     tar xvf qiime-1.9.1.tar.gz
-    python qiime-1.9.1/tests/all_tests.py
+    ```
+
+    We recommend running the tests from within a `screen` session, redirecting all output to a file:
+
+    ```
+    screen
+    python qiime-1.9.1/tests/all_tests.py &> all-tests-output.txt
     ```
 
     All tests except for those related to usearch, sfffile, sffinfo, and torque **must** pass.
