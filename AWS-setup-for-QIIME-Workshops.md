@@ -1,14 +1,29 @@
 This document describes how to set up AWS instances for use in a QIIME workshop. These instructions are written for QIIME 1.9.1, and assume that users will be working through the Illumina Overview Tutorial using a Jupyter (IPython) Notebook server running on AWS. Other analyses are possible using this setup, so these instructions are a good starting point whenever you want to teach QIIME 1.9.1. 
 
-# Information to provide students with before the workshop
+# Workshop planning
+
+This section covers steps that you should take in the weeks or months leading up to your QIIME workshop. 
+
+## Pre-workshop questionnaire
+Consider requesting workshop participants to fill out a questionnaire to gauge their familiarity with the command line, previous use of QIIME and QIIME installation. You can find a questionnaire that was previously used [here](https://docs.google.com/forms/d/1VTz3bJnuq9D-JI7r2tm6iJvRTz_Br5LFiSynvZV4Or8/edit), though some parts of this are not relevant (e.g., requirement that users have installed QIIME before the workshop). 
+
+**TODO**: develop a standard pre-workshop questionnaire? 
+
+## Information to provide students with before the workshop
 
 Students don't need to install QIIME on their laptops, the workshop will use AWS. Students should use Google Chrome during the workshop, which should be installed before they arrive. 
 
+## Workshop schedule
+
+The organizers will want to have an agenda and schedule for the workshop before it begins, so they can share it with attendees and to confirm that you'll be covering what they want you to cover. [Here](https://docs.google.com/document/d/1cHT4zErSv4nMK3_d2SE79rP4FRz9rgH7DEqKnOLHihI/pub) is an example of what this might look like for a two-day workshop. You should discuss the break and lunch schedule with the organizers, as there are often constraints that you'll need to work around. Especially for multi-day workshops, it's convenient to do this in Google Docs (or similar) so that you can update this as the schedule changes. 
+
 # Before the workshop begins
+
+This section covers steps that should be taken on the day before your workshop. **Do not put this off until the last minute, as issues do come up and you'll need time to address them.** These issues usually have to do with the facilities that are available for the workshop - most often wifi-related.
 
 ## Preparing the instances
 
-Before the workshop begins you'll want to boot up all of the AWS instances that you'll use, and test the full tutorial using the same network that the students will be using. This will help you to identify any connectivity issues, etc. Conference and university "guest" networks often will not have port 22 open for ``ssh`` connections. If ``ssh`` connectivity is important for your workshop, be sure to figure out if this will be an issue. If you're only using the IPython notebook, ``ssh`` is not necessary. 
+Before the workshop begins you'll want to boot up all of the AWS instances that you'll use, and test the full tutorial using the same network that the students will be using. This will help you to identify any connectivity issues, etc. (Conference and university "guest" networks often will not have port 22 open for ``ssh`` connections. If ``ssh`` connectivity is important for your workshop, be sure to figure out if this will be an issue. If you're only using the IPython notebook, ``ssh`` is not necessary.)
 
 You should start one m2.4xlarge instance per ~15 workshop participants to avoid having connections to the notebook be rejected. We also recommend starting a dedicated instance for the instructor - that way if connections get rejected for some users it doesn’t affect the instructors presentation.
 
@@ -16,13 +31,16 @@ Start your instances via the AWS interface, following the instructions in QIIME'
 
 **TODO**: Determine if ``~/temp`` is sufficient, or if the default should be changed. 
 
-You should now be able to access the IPython Notebook servers on the AWS instances. Confirm this by opening each via its URL. 
+You should now be able to access the IPython Notebook servers on the AWS instances. Confirm this by opening each via its URL. You should then load the [illumina_overview_tutorial_workshop_template.ipynb](https://github.com/biocore/qiime/blob/1.9.1/examples/ipynb/illumina_overview_tutorial_workshop_template.ipynb) on each instance, as students will start by creating a copy of this notebook. It's a good idea to keep a copy of this notebook on your local desktop as well, as someone will accidentally delete or edit the copy that you load on to the instance. 
 
 ## Information for students
 
 You'll want to make the following information available to all students in the class. I often do this by publishing a google doc, and creating a shortened [bit.ly](bitly.com) link which I write on the board. For example, see http://bit.ly/anl-soils-2013, which is a published Google Doc. This makes it easy to drop extra text in the document as necessary through-out the workshop.
 
 ```
+Workshop schedule:
+ [Insert link to workshop schedule defined above]
+
 Logging into QIIME's IPython notebook:
  [Insert IPython Notebook URL(s) here]
 
@@ -44,15 +62,31 @@ Interested in using AWS for research or education? AWS grants are available:
  http://aws.amazon.com/education/
 ```
 
+## Acknowledgements
+
+As you prepare your slides for the workshop, ask the workshops hosts if there are funding sources that you should include in your acknowledgements, and when and how they would like you to acknowledge that source (e.g., in some cases, the workshop host may want to introduce you and acknowledge their funding source at the beginning of the workshop, or they may just want you to include their logo at the end of your presentation). 
+
+You should acknowledge the QIIME development group early in your presentation. It is important that you let the audience know that QIIME is a team effort with many developers.
+
 # During the workshop
 
-Each student should open the illumina_overview_tutorial_workshop_template link in the IPython notebook. They should immediately go to ``File > Save a Copy`` and save with a descriptive name (e.g., including their name in the notebook name). They should then execute all cells in the notebook to configure their environment. At this point, they’re ready to begin working through the tutorial.
+This section contains steps that should be taken during the workshop.
+
+## Information to provide to students
+
+Make the link to the *Information for students* documentation that you created easily accessible to the students throughout the workshop, for example by writing the URL on the board. 
+
+## Running the Illumina Overview Tutorial
+Each student should open the illumina_overview_tutorial_workshop_template link in the IPython notebook. They should immediately go to ``File > Save a Copy`` and save with a descriptive name (e.g., including their name in the notebook name). They should then execute all cells in the notebook to configure their environment. At this point, they're ready to begin working through the tutorial. You should have students refer to the [Illumina Overview Tutorial](https://github.com/biocore/qiime/blob/1.9.1/examples/ipynb/illumina_overview_tutorial.ipynb) to find the relevant commands. They should copy/paste commands from that notebook into their copy of the template notebook. While commands are running, you should be describing what they're doing.
+
+## Fallback plan
+If you run into serious issues where students can't execute certain steps of the tutorial, or you run out of time and want to show some of the results that the students haven't yet been able to run, have the students execute the command in the *Precomputed Results* section of the Illumina Overview Tutorial. This will generate links to the precomputed output of all of the commands run throughout the tutorial. 
 
 # After the workshop
 
 ## Feedback questionnaire
 
-*TODO*: Develop standard feedback questionnaire to provide to students. 
+**TODO**: Develop standard feedback questionnaire to provide to students. 
 
 ## Completion certificate
 
