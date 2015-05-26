@@ -1,9 +1,9 @@
 Building the QIIME AMI (i.e., the QIIME Amazon Virtual Machine)
 ---------------------------------------------------------------
 
-1. We begin with the StarCluster base x86_64 AMI. The latest StarCluster AMI can be found on the [StarCluster website](http://star.mit.edu/cluster/). For QIIME 1.9.0, we used ``ami-765b3e1f``. This is an Ubuntu 12.04 virtual machine.
+1. We begin with the StarCluster base x86_64 AMI. The latest StarCluster AMI can be found on the [StarCluster website](http://star.mit.edu/cluster/). For QIIME 1.9.1, we used ``ami-765b3e1f``. This is an Ubuntu 12.04 virtual machine.
 
-1. Next, we launch an instance of that AMI (since the Amazon interface changes, we're assuming that the reader knows how to do that). We launch an ``m1.large`` for building the instance, which provides sufficient CPU, memory and storage for building and testing QIIME 1.9.0. Log into that instance over ``ssh``. 
+1. Next, we launch an instance of that AMI (since the Amazon interface changes, we're assuming that the reader knows how to do that). We launch an ``m1.large`` for building the instance, which provides sufficient CPU, memory and storage for building and testing QIIME 1.9.1. Log into that instance over ``ssh``. 
 
 1. Add a repository in order to obtain a newer version of R than is available by default on the system:
 
@@ -63,7 +63,7 @@ step):
 1. Run [``qiime-deploy``](https://github.com/qiime/qiime-deploy). If this fails, try re-running it as sometimes package downloads may timeout, etc.:
 
     ```
-    python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-1.9.0/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
+    python qiime-deploy.py /qiime_software/ -f /qiime_software/qiime-deploy-conf/qiime-1.9.1/qiime.conf --force-remove-failed-dirs --force-remove-previous-repos
     ```
 
 1. Adding sourcing of the QIIME activation script to ``/etc/profile``:
@@ -116,7 +116,7 @@ step):
      `.___.\__||_____||_____||_____||_____||________|
 
 
-    QIIME 1.9.0 AMI (derived from the StarCluster Ubuntu 12.04 AMI)
+    QIIME 1.9.1 AMI (derived from the StarCluster Ubuntu 12.04 AMI)
     www.qiime.org
 
     Getting help: help.qiime.org
@@ -168,9 +168,9 @@ step):
 
     ```
     cd ~/temp
-    wget https://pypi.python.org/packages/source/q/qiime/qiime-1.9.0.tar.gz
-    tar xvf qiime-1.9.0.tar.gz
-    python qiime-1.9.0/tests/all_tests.py
+    wget https://pypi.python.org/packages/source/q/qiime/qiime-1.9.1.tar.gz
+    tar xvf qiime-1.9.1.tar.gz
+    python qiime-1.9.1/tests/all_tests.py
     ```
 
     All tests except for those related to usearch, sfffile, sffinfo, and torque **must** pass.
@@ -184,12 +184,12 @@ step):
 1. Logout and create the AMI with [`starcluster ebsimage`](http://star.mit.edu/cluster/docs/0.93.3/manual/create_new_ami.html#creating-an-ebs-backed-ami). Using StarCluster is important because it cleans up private information that will be stored on the instance, such as your public key. **WARNING: This will prevent you (and anyone else) from ever logging into this instance again!**
 
     ```
-    starcluster ebsimage <instance ID> qiime-190
+    starcluster ebsimage <instance ID> qiime-191
     ```
 
 1. From the AWS console, terminate the instance.
 
-1. Tag the new AMI and corresponding snapshot to indicate it is the QIIME 1.9.0 AMI.
+1. Tag the new AMI and corresponding snapshot to indicate it is the QIIME 1.9.1 AMI.
 
 1. Start a new instance using the AMI you just created. Follow the instructions in the [QIIME AWS tutorial](http://qiime.org/tutorials/working_with_aws.html) to start an IPython Notebook server. Make sure that you can log in to the server from a web browser and that running QIIME commands works as expected (e.g., `print_qiime_config.py`).
 
