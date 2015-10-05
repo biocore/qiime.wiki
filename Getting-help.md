@@ -23,6 +23,12 @@ To print configuration and version info for QIIME and its dependencies, run:
     
     print_qiime_config.py
 
+## Educational resources
+
+- [Gut Check: Exploring Your Microbiome (Coursera)](https://www.coursera.org/learn/microbiome)
+- [An Introduction To Applied Bioinformatics](http://readIAB.org/)
+- Guide to statistical analysis in microbial ecology: [GUSTA ME](http://mb3is.megx.net/gustame)
+
 ## Scientific computing resources
 
 - Software Carpentry (educational resources for Linux and scientific computing): [software-carpentry.org](http://software-carpentry.org)
