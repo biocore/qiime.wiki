@@ -32,7 +32,7 @@ Start your instances via the AWS interface, following the instructions in QIIME'
 Once the instances are running, you'll need to change to a new directory so that you'll have enough storage for multiple users to be able to run the tutorial. **If you skip this step, your students will start getting failures when they're almost done with the tutorial.** Run the following command:
 
 ```
-mkdir --mode a+rwx /mnt/workshop
+sudo mkdir --mode a+rwx /mnt/workshop
 cd /mnt/workshop
 ```
 
