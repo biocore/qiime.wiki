@@ -25,6 +25,12 @@ There may be a QIIME workshop near you sometime soon. You can [see this list](ht
 
 The following is some feedback we've received on past QIIME workshops:
 
+> "Thank you and your organization so much. The two instructors were superb. We learned a lot from them. We give them an A+."
+
+> Wasun Chantratita, Ph.D., Professor of Clinical Pathology, Head of Medical Genomics Center, Ramathibodi Hospital, Mahidol University (following workshop at Mahidol University, Thailand taught by Jai Rideout and Tony Walters in December 2015). 
+
+***
+
 > "Your workshop was one of the very best I've ever attended. I also enjoyed hearing about all the new things you are developing for your already great platform---and to have you take us under the hood! I am certain that qiime will be used soon for a number of interesting projects by our RCNers."
 
 > -Prof. Susan Brawley, University of Maine (following NSF Porphyra RCN at Acadia National Park, Oct 2014)
