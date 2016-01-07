@@ -2,7 +2,7 @@
 
 Official QIIME workshops are led by the QIIME Masters (QM). A QM is developer or expert who is the lead moderator on the [QIIME forum](http://forum.qiime.org) for 2 weeks, approximately 2 times per year. This commitment requires that the QM read and reply (or delegate replies) to all incoming forum questions (currently around 1000 emails per month), so greatly increases their knowledge of QIIME and common issues with QIIME. After serving as a QM, they are experts not only in QIIME's algorithms and pipelines, but also in know how to troubleshoot software and methodological problems. 
 
-The full list of current and past QIIME Masters is [here](https://docs.google.com/spreadsheet/pub?key=0Al5I5SpinkP6dDcwekFNbkJPWEtRUVo4Wl9BTUdMWnc&single=true&gid=0&range=A1%3AE5&output=html&widget=true). 
+The full list of current and past QIIME Masters is [here](https://docs.google.com/spreadsheets/d/1Sf__RHeiGlsgAacmh-pe7xbM3Sqrnmw5MMOTquZWtfU/pubhtml?gid=0&single=true). 
 
 If you are interested in hosting an official QIIME workshop (for example, at your university or at a conference) you'll need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. We take donations for these workshops to support continued development and support of QIIME. The donation per day for each QM is $1000USD, plus their travel, lodging and meal expenses. Under special circumstances we may be able to reduce this donation amount. All funds raised through workshops are used directly for QIIME. No one is profiting financially from these donations (but the entire QIIME user community profits from the software improvements and technical support that the donations facilitate). 
 
