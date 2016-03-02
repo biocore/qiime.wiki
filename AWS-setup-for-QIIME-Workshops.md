@@ -40,6 +40,10 @@ You'll next follow the instructions for [connecting to the EC2 instances using t
 
 You should now be able to access the IPython Notebook servers on the AWS instances. Confirm this by opening each via its URL. You should then load [illumina_overview_tutorial_workshop_template.ipynb](https://github.com/biocore/qiime/blob/1.9.1/examples/ipynb/illumina_overview_tutorial_workshop_template.ipynb) on each instance, as students will start by creating a copy of this notebook. It's a good idea to keep a copy of this notebook on your local desktop as well, as someone may accidentally delete or edit the copy that you load on to the instance. 
 
+## Notebook Introduction
+
+One comment we received multiple years in a row at the Cesky Krumlov Workshop on Genomics is that students are confused by what the Notebook is. In the case of this particular workshop, students have typically been operating in a terminal for a week and the change for this tutorial leads to confusion. As a result, we developed a light [tutorial](https://gist.github.com/wasade/369a493240d5ca29df05) focused on covering the basics of what the Notebook is and interaction. This notebook does assume that `fortune` and `cowsay` are available in the environment, which can be installed on the instances by issuing `sudo apt-get install fortune cowsay`.
+
 ## Information for students
 
 You'll want to make the following information available to all students in the class. I often do this by publishing a google doc, and creating a shortened [bit.ly](bitly.com) link which I write on the board. For example, see http://bit.ly/acadia-rcn-qiime, which is a published Google Doc. This makes it easy to drop extra text in the document as necessary through-out the workshop.
@@ -53,7 +57,7 @@ Logging into QIIME's IPython notebook:
 
 Password:
  qiime
-
+ 
 We'll work through this tutorial:
  http://qiime.org/tutorials/illumina_overview_tutorial.html
 
