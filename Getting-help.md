@@ -5,6 +5,8 @@
 * [Getting help with QIIME](#getting-help-with-qiime)
 * [Reporting bugs and requesting new features](#reporting-bugs-and-requesting-new-features)
 
+This page documents how to get help with QIIME 1. QIIME 2 is currently available as an early experimental (alpha) release. If you're looking for help with QIIME 2, you should start at [2.qiime.org](http://2.qiime.org).
+
 # Useful resources
 
 The following resources may be helpful when learning and using QIIME.
