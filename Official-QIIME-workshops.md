@@ -4,11 +4,14 @@ Official QIIME workshops are led by the QIIME Masters (QM). A QM is developer or
 
 We run both open-enrollment workshops and hosted workshops. An open-enrollment workshop is open to the public for registration, and there is a per-person fee for attending. A hosted workshop is generally hosted by some organization, and that organization makes a donation for the workshop and has control over who can attend.
 
-Available open-enrollment workshops are listed at [workshops.qiime.org](https://workshops.qiime.org). You can find and enroll for open-enrollment workshops there. The rest of this document provides information about how to host a workshop. 
+Available open-enrollment workshops are listed at [workshops.qiime2.org](https://workshops.qiime2.org). You can find and enroll for open-enrollment workshops there. The rest of this document provides information about how to host a workshop. 
 
 # Hosting a QIIME workshop
 
-If you are interested in hosting a QIIME workshop (for example, at your university or at a conference) you'll need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. We take donations for these workshops to support continued development and support of QIIME. The donation per day for each QM is $1000USD, plus their travel, lodging and meal expenses. Under special circumstances we may be able to reduce this donation amount. All funds raised through workshops are used directly for QIIME. No one is profiting financially from these donations (but the entire QIIME user community profits from the software improvements and technical support that the donations facilitate). Most commonly, hosted QIIME workshops are two days long and have two instructors, but there is lot of flexibility.  
+If you are interested in hosting a QIIME workshop (for example, at your university or at a conference) you'll generally need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. We take donations for these workshops to support continued development and support of QIIME and to cover the cost of 
+travel, lodging and meal expenses, and time for the QMs. All funds raised through workshops are used directly for QIIME.
+
+Most commonly, hosted QIIME workshops are two days long and have two instructors, but there is flexibility.  
 
 Antonio Gonzalez and Greg Caporaso organize the official QIIME workshops. **If you are interested in hosting one, you should contact them at qiime.workshops@gmail.com.** Please answer the following information in your message:    
 * Would this be a dedicated QIIME workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
@@ -16,7 +19,7 @@ Antonio Gonzalez and Greg Caporaso organize the official QIIME workshops. **If y
 * How many participants are you expecting?
 * Do the participants have their own datasets? If so, what sequencing platform are they using? Will they be bringing data with them to the workshop?
 * Do the participants typically work with amplicon survey (i.e., 16S rRNA, ITS, ...) data, or whole community shotgun data? If amplicon data, what genes and primers do they use?
-* What kind of computer resources do you have that would be available during the workshop?
+* What kind of computer resources do you have that would be available during the workshop? Would you prefer to use your own computer resource for the workshop, or would you prefer that we provide the computational resources (probably via the Amazon Cloud).
 * Would you be interested in opening your workshop for public registration? We're ok with you charging participants to help offset your costs for hosting the workshop, but we'll want to discuss the logistics with you (just as we're not profiting from the workshop we wouldn't want you to be). 
 
 # Feedback from prior workshop attendees
