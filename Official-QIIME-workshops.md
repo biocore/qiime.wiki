@@ -8,12 +8,13 @@ Available open-enrollment workshops are listed at [workshops.qiime2.org](https:/
 
 # Hosting a QIIME workshop
 
-If you are interested in hosting a QIIME workshop (for example, at your university or at a conference) you'll generally need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. We take donations for these workshops to support continued development and support of QIIME and to cover the cost of 
-travel, lodging and meal expenses, and time for the QMs. All funds raised through workshops are used directly for QIIME.
+If you are interested in hosting a QIIME workshop (for example, at your university or at a conference) you'll generally need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. Most commonly, hosted QIIME workshops are two days long and have two instructors, but there is flexibility.  
 
-Most commonly, hosted QIIME workshops are two days long and have two instructors, but there is flexibility.  
+Antonio Gonzalez and Greg Caporaso organize the official QIIME workshops. **If you are interested in hosting one, you should contact them at qiime.workshops@gmail.com.** 
 
-Antonio Gonzalez and Greg Caporaso organize the official QIIME workshops. **If you are interested in hosting one, you should contact them at qiime.workshops@gmail.com.** Please answer the following information in your message:    
+We take donations for these workshops to support continued development of QIIME and to cover the cost of travel, lodging and meal expenses, and time for the workshop instructors. All funds raised through workshops are used to support QIIME and QIIME development (no one is profiting from these workshops). We'll provide you with a price quote for the workshop when you get in touch with us. 
+
+Please answer the following information in your message:    
 * Would this be a dedicated QIIME workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
 * What is goal of the workshop (for example, for students to develop an understanding of QIIME's algorithms or pipelines, to assist students with analyzing their own data, to instruct students interested in software development, etc)?
 * How many participants are you expecting?
