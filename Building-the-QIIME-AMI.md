@@ -1,3 +1,12 @@
+**[QIIME 2](https://qiime2.org) has succeeded QIIME 1 as of 1 January 2018. QIIME 1 is no longer officially supported**, as our development and support efforts are now focused entirely on QIIME 2. For more information, see our blog post: [QIIME 2 has succeeded QIIME 1](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/).
+
+
+***
+
+<details>
+<summary>View previous content of this page</summary>
+
+
 Building the QIIME AMI (i.e., the QIIME Amazon Virtual Machine)
 ---------------------------------------------------------------
 
@@ -216,3 +225,5 @@ step):
 Acknowledgements
 ----------------
 This document was initially derived from our [AMI release notes](https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit?usp=sharing) and the [qiime-deploy README.md](https://github.com/qiime/qiime-deploy/blob/master/README.md).
+
+</details>
