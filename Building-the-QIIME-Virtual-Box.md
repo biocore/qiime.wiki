@@ -1,3 +1,11 @@
+**[QIIME 2](https://qiime2.org) has succeeded QIIME 1 as of 1 January 2018. QIIME 1 is no longer officially supported**, as our development and support efforts are now focused entirely on QIIME 2. For more information, see our blog post: [QIIME 2 has succeeded QIIME 1](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/).
+
+
+***
+
+<details>
+<summary>View previous content of this page</summary>
+
 https://docs.google.com/document/d/1F0rLYXkn4wPj83kIWzHb-sJzYJwtXKs3o073VRgOXQg/edit#heading=h.6z0xc9nyb9le
 
 sudo apt-get install python-setuptools htop vim screen
@@ -34,3 +42,4 @@ for shrinking image, hold ESC key when booting VM. **these steps may not be nece
 
 follow second option suggested by emperor in chrome
 
+</details>
