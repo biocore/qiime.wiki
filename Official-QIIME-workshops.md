@@ -1,6 +1,6 @@
-# About official QIIME workshops
+# About official QIIME 2 workshops
 
-Official QIIME workshops are led by the QIIME Masters (QM). A QM is developer or expert who is the lead moderator on the [QIIME forum](http://forum.qiime.org) for 2 weeks, approximately 2 times per year. This commitment requires that the QM read and reply (or delegate replies) to all incoming forum questions (currently around 1000 emails per month), so greatly increases their knowledge of QIIME and common issues with QIIME. After serving as a QM, they are experts not only in QIIME's algorithms and pipelines, but also in know how to troubleshoot software and methodological problems.
+Official QIIME 2 workshops are led by the QIIME Masters (QM). A QM is developer or expert who is a moderator on the [QIIME 2 forum](https://forum.qiime2.org), and who has taught at several previous QIIME 2 workshops. QMs are experts not only in QIIME's algorithms and pipelines, but also know how to troubleshoot software and methodological problems.
 
 We run both open-enrollment workshops and hosted workshops. An open-enrollment workshop is open to the public for registration, and there is a per-person fee for attending. A hosted workshop is generally hosted by some organization, and that organization makes a donation for the workshop and has control over who can attend.
 
@@ -8,15 +8,15 @@ Available open-enrollment workshops are listed at [workshops.qiime2.org](https:/
 
 # Hosting a QIIME workshop
 
-If you are interested in hosting a QIIME workshop (for example, at your university or at a conference) you'll generally need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. Most commonly, hosted QIIME workshops are two days long and have two instructors, but there is flexibility.  
+If you are interested in hosting a QIIME 2 workshop (for example, at your university or at a conference) you'll generally need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. Most commonly, hosted QIIME 2 workshops are two days long and have two instructors, but there is flexibility.  
 
-Antonio Gonzalez and Greg Caporaso organize the official QIIME workshops. **If you are interested in hosting one, you should contact them at qiime.workshops@gmail.com.** 
+Antonio Gonzalez and Greg Caporaso organize the official QIIME 2 workshops. **If you are interested in hosting one, you should contact them at qiime.workshops@gmail.com.** 
 
-We take donations for these workshops to support continued development of QIIME and to cover the cost of travel, lodging and meal expenses, and time for the workshop instructors. All funds raised through workshops are used to support QIIME and QIIME development (no one is profiting from these workshops). We'll provide you with a price quote for the workshop when you get in touch with us. 
+We take donations for these workshops to support continued development of QIIME 2 and to cover the cost of travel, lodging and meal expenses, and time for the workshop instructors. All funds raised through workshops are used to support QIIME 2 and QIIME 2 development (no one is profiting from these workshops). We'll provide you with a price quote for the workshop when you get in touch with us. 
 
 Please answer the following information in your message:    
-* Would this be a dedicated QIIME workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
-* What is goal of the workshop (for example, for students to develop an understanding of QIIME's algorithms or pipelines, to assist students with analyzing their own data, to instruct students interested in software development, etc)?
+* Would this be a dedicated QIIME 2 workshop, or part of a more general workshop? If the latter, is the workshop focused primarily on biology, software development, bioinformatics, another topic, or some combination of those?
+* What is goal of the workshop (for example, for students to develop an understanding of QIIME 2's algorithms or pipelines, to assist students with analyzing their own data, to instruct students interested in software development, etc)?
 * How many participants are you expecting?
 * Do the participants have their own datasets? If so, what sequencing platform are they using? Will they be bringing data with them to the workshop?
 * Do the participants typically work with amplicon survey (i.e., 16S rRNA, ITS, ...) data, or whole community shotgun data? If amplicon data, what genes and primers do they use?
@@ -60,4 +60,5 @@ The following is some feedback we've received on past QIIME workshops:
 
 # Upcoming and past QIIME workshops
 
-You can see [this list](https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&output=html) of the current and past QIIME workshops. Open-enrollment workshops are highlighted.
+ * [Upcoming and past QIIME 2 workshops.](https://workshops.qiime2.org)
+ * [Past QIIME 1 & 2 workshops.](https://docs.google.com/spreadsheet/pub?key=0AvglGXLayhG7dDB2UFBXcW5Vd1VFT25fWWRtVUprclE&single=true&gid=0&output=html) Open-enrollment workshops are highlighted.
