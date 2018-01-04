@@ -1,11 +1,23 @@
+**[QIIME 2](https://qiime2.org) has succeeded QIIME 1 as of 1 January 2018. QIIME 1 is no longer officially supported**, as our development and support efforts are now focused entirely on QIIME 2. For more information, see our blog post: [QIIME 2 has succeeded QIIME 1](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/).
+
+QIIME 1 users should transition from QIIME 1 to [QIIME 2](https://qiime2.org). If you're new to QIIME, you should start by learning [QIIME 2](https://qiime2.org), not QIIME 1.
+
+This forum is no longer officially moderated by the QIIME development team. While developers and users may occasionally answer questions here, we are not regularly monitoring this forum or replying to questions.
+
+**To get help with [QIIME 2](https://qiime2.org), please visit the [QIIME 2 Forum](https://forum.qiime2.org).**
+
+
+***
+
+<details>
+<summary>View previous content of this page</summary>
+
 # Table of contents
 
 * [Useful resources](#useful-resources)
 * [Learning QIIME](#learning-qiime)
 * [Getting help with QIIME](#getting-help-with-qiime)
 * [Reporting bugs and requesting new features](#reporting-bugs-and-requesting-new-features)
-
-**This page documents how to get help with QIIME 1. QIIME 2 is currently available as an early experimental (alpha) release. If you're looking for help with QIIME 2, you should start at [2.qiime.org](http://2.qiime.org).**
 
 # Useful resources
 
@@ -103,3 +115,4 @@ If this seems like a lot of work to do before sending us a message, remember tha
 # Reporting bugs and requesting new features
 
 If you think you've identified a bug in QIIME, you should post it to the [QIIME issue tracker](http://github.com/qiime/qiime/issues). If there is a feature that you're interested in seeing a future version of QIIME, the [QIIME issue tracker](http://github.com/qiime/qiime/issues) is also the place to post that. 
+</details>
