@@ -1,4 +1,12 @@
-This document describes how to set up AWS instances for use in a QIIME workshop. These instructions are written for QIIME 1.9.1, and assume that users will be working through the Illumina Overview Tutorial using a Jupyter (IPython) Notebook server running on AWS. Other analyses are possible using this setup, so these instructions are a good starting point whenever you want to teach QIIME 1.9.1. 
+**[QIIME 2](https://qiime2.org) has succeeded QIIME 1 as of 1 January 2018. QIIME 1 is no longer officially supported**, as our development and support efforts are now focused entirely on QIIME 2. For more information, see our blog post: [QIIME 2 has succeeded QIIME 1](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/).
+
+
+***
+
+<details>
+<summary>View previous content of this page</summary>
+
+**These instructions are written for QIIME 1.9.1.** This document describes how to set up AWS instances for use in a QIIME workshop, and assume that users will be working through the Illumina Overview Tutorial using a Jupyter (IPython) Notebook server running on AWS. Other analyses are possible using this setup, so these instructions are a good starting point whenever you want to teach QIIME 1.9.1. 
 
 # Workshop planning
 
@@ -120,3 +128,5 @@ All the best,
 [Image of your signature]
 [your name] (on behalf of the organizers)
 ```
+
+</details>
