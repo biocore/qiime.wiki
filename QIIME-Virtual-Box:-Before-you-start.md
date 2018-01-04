@@ -1,3 +1,13 @@
+**[QIIME 2](https://qiime2.org) has succeeded QIIME 1 as of 1 January 2018. QIIME 1 is no longer officially supported**, as our development and support efforts are now focused entirely on QIIME 2. For more information, see our blog post: [QIIME 2 has succeeded QIIME 1](https://qiime.wordpress.com/2018/01/03/qiime-2-has-succeeded-qiime-1/).
+
+
+***
+
+<details>
+<summary>View previous content of this page</summary>
+
+**This page documents QIIME 1.9.1.**
+
 # Copy/paste in the Virtual Box
 
 To copy and paste to and from all applications except the terminal, use control-c and control-v, respectively. To copy and paste to and from the terminal, use control-shift-c and control-shift-v, respectively. Note however that you will need to install the guest additions BEFORE this works. The steps for installing the guest additions are described in this document. You can also copy and paste via the 'Edit' menu before or after installing the guest additions.
@@ -70,3 +80,4 @@ To analyze your data with the QIIME Virtual Box you will need to have access to 
    If you do this every time you restart your machine you will have the connection to your real machine through the Shared_Folder on your virtual machine desktop.
 
 3. Post the data on an external server and retrieve it using wget, scp, sftp, etc.
+</details>
