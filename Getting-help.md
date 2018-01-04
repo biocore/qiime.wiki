@@ -2,8 +2,6 @@
 
 QIIME 1 users should transition from QIIME 1 to [QIIME 2](https://qiime2.org). If you're new to QIIME, you should start by learning [QIIME 2](https://qiime2.org), not QIIME 1.
 
-This forum is no longer officially moderated by the QIIME development team. While developers and users may occasionally answer questions here, we are not regularly monitoring this forum or replying to questions.
-
 **To get help with [QIIME 2](https://qiime2.org), please visit the [QIIME 2 Forum](https://forum.qiime2.org).**
 
 
