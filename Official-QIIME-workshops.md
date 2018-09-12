@@ -10,7 +10,7 @@ Available open-enrollment workshops are listed at [workshops.qiime2.org](https:/
 
 If you are interested in hosting a QIIME 2 workshop (for example, at your university or at a conference) you'll generally need two QMs for up to 25 participants, and one additional QM per additional (up to) 25 participants. Most commonly, hosted QIIME 2 workshops are two days long and have two instructors, but there is flexibility.  
 
-**If you are interested in hosting one, you should contact them at caporaso.lab@gmail.com.** 
+**If you are interested in hosting one, please contact caporaso.lab@gmail.com.** 
 
 We take donations for these workshops to support continued development of QIIME 2 and to cover the cost of travel, lodging and meal expenses, and time for the workshop instructors. All funds raised through workshops are used to support QIIME 2 and QIIME 2 development (no one is profiting from these workshops). We'll provide you with a price quote for the workshop when you get in touch with us. 
 
